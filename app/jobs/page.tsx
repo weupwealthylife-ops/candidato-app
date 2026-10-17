@@ -1,6 +1,7 @@
 import { createClient } from '@supabase/supabase-js'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Nav from '@/components/Nav'
 
 export const metadata: Metadata = {
   title: 'Vacantes — Candidato®',
@@ -74,21 +75,9 @@ export default async function JobsPage({
   ]
 
   return (
-    <div style={{ minHeight: '100vh', backgroundColor: offWhite, fontFamily: "'Inter', system-ui, sans-serif" }}>
-      {/* Nav */}
-      <div style={{ background: forest, padding: '0 24px', height: 52, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        <a href="https://candidato.com.co" style={{ color: 'white', fontWeight: 700, fontSize: '13px', letterSpacing: '0.08em', textTransform: 'uppercase', textDecoration: 'none' }}>
-          Candidato® ✦
-        </a>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-          <Link href="/empresas/dashboard" style={{ color: 'rgba(255,255,255,.65)', fontSize: '12px', fontWeight: 600, textDecoration: 'none', letterSpacing: '0.02em' }}>
-            Panel empresa
-          </Link>
-          <a href="/app" style={{ background: coral, color: 'white', borderRadius: '8px', padding: '6px 14px', fontSize: '13px', fontWeight: 700, textDecoration: 'none' }}>
-            Postularme gratis →
-          </a>
-        </div>
-      </div>
+    <div style={{ minHeight: '100vh', backgroundColor: offWhite, fontFamily: "'Instrument Sans', system-ui, sans-serif" }}>
+      <Nav />
+
 
       <div style={{ maxWidth: '820px', margin: '0 auto', padding: '40px 16px 80px' }}>
         {/* Header */}

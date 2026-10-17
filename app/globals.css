@@ -762,7 +762,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,.btn:focus-visible
 .form-hd p{font-size:.72rem;color:var(--ink-45)}
 .frow{display:grid;grid-template-columns:1fr 1fr;gap:.65rem}
 .fg{margin-bottom:.65rem}
-.fg label{display:block;font-size:.67rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-45);margin-bottom:.28rem}
+.fg label{display:block;font-size:.75rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-45);margin-bottom:.28rem}
 .fg input,.fg select,.fg textarea{
   width:100%;background:var(--white);border:1px solid var(--line);border-radius:7px;
   padding:9px 11px;color:var(--ink);font-family:var(--body);font-size:.83rem;
@@ -795,7 +795,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,.btn:focus-visible
   display:flex;align-items:center;justify-content:center;gap:8px;
 }
 .sub-btn:hover{background:var(--forest-dk);transform:translateY(-1px);box-shadow:0 10px 28px rgba(27,59,62,.28)}
-.form-note{font-size:.65rem;color:var(--ink-45);text-align:center;margin-top:.6rem}
+.form-note{font-size:.75rem;color:var(--ink-45);text-align:center;margin-top:.6rem}
 .success-box{display:none;text-align:center;padding:1.8rem 0}
 .success-ico{font-size:2.4rem;margin-bottom:.8rem}
 .success-title{font-family:var(--head);font-size:1.2rem;font-weight:700;color:var(--ink);margin-bottom:.4rem;letter-spacing:-.02em}
@@ -925,7 +925,7 @@ footer{
   display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.8rem;
 }
 .f-brand{font-family:var(--head);font-size:.92rem;font-weight:700;color:rgba(255,255,255,.5)}
-.f-copy{font-size:.68rem;color:rgba(255,255,255,.2)}
+.f-copy{font-size:.75rem;color:rgba(255,255,255,.2)}
 .f-links{display:flex;gap:1.3rem}
 .f-links a{font-size:.72rem;color:rgba(255,255,255,.3);transition:color .2s}
 .f-links a:hover{color:rgba(255,255,255,.65)}
@@ -1013,7 +1013,7 @@ footer{
   .contact-row{gap:.75rem}
 }
 @media(max-width:640px){
-  nav{height:60px;padding:0 5vw}
+  nav.nav{height:60px;padding:0 5vw}
   .lang-pill{display:none}
   .hero-l{padding:94px 5vw 56px}
   .hero-h1{font-size:clamp(2.2rem,8vw,3rem)}
@@ -1035,6 +1035,8 @@ footer{
   .cc-btn{width:56px;height:56px}
   .testimonials-grid{grid-template-columns:1fr}
   .testimonial-card-3{display:none}
+  /* Ensure touch targets meet 44px minimum on mobile */
+  .btn-forest,.btn-coral,.btn-outline{min-height:44px}
   .btn-sm{min-height:36px}
 }
 @media(max-width:380px){
@@ -1298,7 +1300,7 @@ footer{
 .ob-gate-eyebrow{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--coral);margin-bottom:.7rem}
 .ob-gate-title{font-family:var(--head);font-size:1.45rem;font-weight:800;color:var(--ink);letter-spacing:-.03em;line-height:1.15;margin-bottom:.45rem}
 .ob-gate-sub{font-size:.8rem;color:var(--ink-45);margin-bottom:1.4rem;line-height:1.6}
-.ob-gate-hint{font-size:.71rem;color:var(--ink-45);text-align:center;margin-top:.9rem;line-height:1.55}
+.ob-gate-hint{font-size:.75rem;color:var(--ink-45);text-align:center;margin-top:.9rem;line-height:1.55}
 
 /* Role cards */
 .ob-role-cards-wrap{background:var(--off);border-radius:14px;padding:5px;margin-bottom:1.3rem}
@@ -1327,7 +1329,7 @@ footer{
   margin-bottom:1rem;
 }
 .ob-gate-divider::before,.ob-gate-divider::after{content:'';flex:1;height:1px;background:var(--line)}
-.ob-gate-divider span{font-size:.7rem;font-weight:600;color:var(--ink-45);white-space:nowrap;letter-spacing:.03em}
+.ob-gate-divider span{font-size:.75rem;font-weight:600;color:var(--ink-45);white-space:nowrap;letter-spacing:.03em}
 .ob-gate-input{
   width:100%;padding:12px 16px;border-radius:10px;
   border:1.5px solid var(--line);background:var(--white);
@@ -1503,7 +1505,7 @@ footer{
   .frow{grid-template-columns:1fr}
 
   /* Landing */
-  nav{height:60px;padding:0 5vw}
+  nav.nav{height:60px;padding:0 5vw}
   .lang-pill{display:none}
   .hero-l{padding:94px 5vw 56px}
   .hero-h1{font-size:clamp(2.2rem,8vw,3rem)}

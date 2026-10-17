@@ -4185,7 +4185,7 @@ function MyJobsView({ userEmail, coName, onPost, t }: {
                       </span>
                     )}
                     {pushResult[j.id] === undefined && j.push_sent_at && (
-                      <span style={{ fontSize: '.71rem', color: 'var(--ink-45)' }}>
+                      <span style={{ fontSize: '.75rem', color: 'var(--ink-45)' }}>
                         ✓ {t('Push enviado', 'Push sent')}
                       </span>
                     )}
@@ -4540,7 +4540,7 @@ function PostJobView({ userEmail, onSuccess, t }: {
               ) : (
                 /* Bundle picker */
                 <div style={{ marginBottom: '.9rem' }}>
-                  <div style={{ fontSize: '.68rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.08em', color: 'var(--ink-45)', marginBottom: '.7rem' }}>
+                  <div style={{ fontSize: '.75rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.08em', color: 'var(--ink-45)', marginBottom: '.7rem' }}>
                     {t('¿Cuántas vacantes necesitás?', 'How many listings do you need?')}
                   </div>
                   <div style={{ display: 'flex', gap: '.7rem' }}>
