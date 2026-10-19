@@ -57,7 +57,7 @@ export default function Nav() {
           <div className="nav-mobile-inner" onClick={e => e.stopPropagation()}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
               <span style={{ fontFamily: 'var(--head)', fontWeight: 700, color: 'var(--forest)', fontSize: '1rem' }}>Candidato®</span>
-              <button onClick={close} style={{ background: 'none', border: 'none', fontSize: '1.3rem', cursor: 'pointer', color: 'var(--ink-45)', lineHeight: 1 }}>✕</button>
+              <button onClick={close} style={{ background: 'none', border: 'none', fontSize: '1.3rem', cursor: 'pointer', color: 'var(--ink-45)', lineHeight: 1, width: 44, height: 44, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: 8 }}>✕</button>
             </div>
             <nav style={{ display: 'flex', flexDirection: 'column', gap: '.15rem' }}>
               {[
@@ -81,8 +81,8 @@ export default function Nav() {
               </a>
             </div>
             <div style={{ display: 'flex', gap: '.5rem', marginTop: '1.2rem', justifyContent: 'center' }}>
-              <button style={{ background: lang === 'es' ? 'var(--forest)' : 'var(--off)', color: lang === 'es' ? 'white' : 'var(--ink-45)', border: 'none', borderRadius: 6, padding: '6px 14px', fontWeight: 700, fontSize: '.8rem', cursor: 'pointer' }} onClick={() => setLang('es')}>ES</button>
-              <button style={{ background: lang === 'en' ? 'var(--forest)' : 'var(--off)', color: lang === 'en' ? 'white' : 'var(--ink-45)', border: 'none', borderRadius: 6, padding: '6px 14px', fontWeight: 700, fontSize: '.8rem', cursor: 'pointer' }} onClick={() => setLang('en')}>EN</button>
+              <button style={{ background: lang === 'es' ? 'var(--forest)' : 'var(--off)', color: lang === 'es' ? 'white' : 'var(--ink-45)', border: 'none', borderRadius: 6, padding: '10px 18px', fontWeight: 700, fontSize: '.8rem', cursor: 'pointer', minHeight: 44 }} onClick={() => setLang('es')}>ES</button>
+              <button style={{ background: lang === 'en' ? 'var(--forest)' : 'var(--off)', color: lang === 'en' ? 'white' : 'var(--ink-45)', border: 'none', borderRadius: 6, padding: '10px 18px', fontWeight: 700, fontSize: '.8rem', cursor: 'pointer', minHeight: 44 }} onClick={() => setLang('en')}>EN</button>
             </div>
           </div>
         </div>

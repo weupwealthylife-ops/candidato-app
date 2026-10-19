@@ -18,6 +18,8 @@ export default function Footer() {
         <a href="/app">{t('Candidatos', 'Candidates')}</a>
         <a href="#pricing">{t('Empresas', 'Companies')}</a>
         <a href="#contact">{t('Contacto', 'Contact')}</a>
+        <a href="/privacidad">{t('Privacidad', 'Privacy')}</a>
+        <a href="/terminos">{t('Términos', 'Terms')}</a>
       </div>
     </footer>
   )

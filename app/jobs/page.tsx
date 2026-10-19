@@ -101,11 +101,12 @@ export default async function JobsPage({
                 style={{
                   flex: 1, padding: '10px 14px', borderRadius: '10px', border: '1.5px solid #ddd',
                   fontSize: '14px', fontFamily: 'inherit', outline: 'none', background: 'white',
+                  minHeight: '44px',
                 }}
               />
               <button
                 type="submit"
-                style={{ background: forest, color: 'white', border: 'none', borderRadius: '10px', padding: '10px 20px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}
+                style={{ background: forest, color: 'white', border: 'none', borderRadius: '10px', padding: '10px 20px', fontWeight: 700, fontSize: '14px', cursor: 'pointer', minHeight: '44px' }}
               >
                 Buscar
               </button>

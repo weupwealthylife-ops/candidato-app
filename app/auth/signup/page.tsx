@@ -184,12 +184,12 @@ export default function SignupPage() {
 
               <p style={{ textAlign: 'center', fontFamily: 'var(--body)', fontSize: '.78rem', color: '#9aacac', marginTop: '1.25rem', lineHeight: 1.6 }}>
                 Al continuar, aceptás nuestros{' '}
-                <a href="/terminos" style={{ color: FOREST }}>Términos</a> y{' '}
-                <a href="/privacidad" style={{ color: FOREST }}>Política de privacidad</a>.
+                <a href="/terminos" style={{ color: FOREST, display: 'inline-block', padding: '4px 2px' }}>Términos</a> y{' '}
+                <a href="/privacidad" style={{ color: FOREST, display: 'inline-block', padding: '4px 2px' }}>Política de privacidad</a>.
               </p>
 
               <div style={{ textAlign: 'center', marginTop: '2rem', paddingTop: '1.5rem', borderTop: '1px solid #eaeae6' }}>
-                <Link href="/" style={{ fontFamily: 'var(--body)', fontSize: '.83rem', color: '#6a8a8a', textDecoration: 'none' }}>
+                <Link href="/" style={{ fontFamily: 'var(--body)', fontSize: '.83rem', color: '#6a8a8a', textDecoration: 'none', display: 'inline-block', padding: '12px 8px', minHeight: 44 }}>
                   ← Volver al inicio
                 </Link>
               </div>

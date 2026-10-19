@@ -358,7 +358,7 @@ export default function Pricing() {
             )}
             <a
               href="https://wa.me/573205046723?text=Hola%2C%20vengo%20de%20candidato.com.co%20y%20me%20interesa%20un%20plan%20enterprise"
-              style={{ color: 'var(--forest)', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: 3, display: 'inline-block', padding: '.5rem 0' }}
+              style={{ color: 'var(--forest)', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: 3, display: 'inline-flex', alignItems: 'center', minHeight: '44px', padding: '0 4px' }}
               target="_blank"
               rel="noopener noreferrer"
             >
