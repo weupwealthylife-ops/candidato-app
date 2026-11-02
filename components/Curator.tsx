@@ -117,7 +117,7 @@ export default function Curator() {
                   <div className="mac-avatar">AN</div>
                 </div>
                 <div className="mac-search-section">
-                  <div className="mac-search-bar">
+                  <div className="mac-search-bar" aria-hidden="true">
                     <span className="mac-search-ico" style={{ fontStyle: 'normal', opacity: .5 }}>⌕</span>
                     <div className="mac-search-input">
                       <span className="mac-search-hint">

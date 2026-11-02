@@ -54,6 +54,9 @@ export default function Hero() {
             </a>
           </div>
         </div>
+        <a href="#process" className="hero-learn-more">
+          {t('↓ Cómo funciona', '↓ How it works')}
+        </a>
         <div style={{ display: 'flex', alignItems: 'center', gap: '.6rem', marginBottom: '1.2rem', flexWrap: 'wrap' }}>
           <div style={{ display: 'flex', alignItems: 'center' }}>
             {[['D','#EA6440'],['A','#1B3B3E'],['C','#264D51'],['M','#4A6FA5']].map(([init, bg], i) => (

@@ -104,6 +104,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,.btn:focus-visible
 .hero-cta-group{display:flex;flex-direction:column;gap:.4rem}
 .hero-cta-label{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-45)}
 .hero-cta-divider{font-size:.8rem;color:var(--ink-45);align-self:center;padding:.5rem 0}
+.hero-learn-more{display:inline-flex;align-items:center;gap:.4rem;font-size:.82rem;font-weight:600;color:var(--ink-45);text-decoration:none;margin:.9rem 0 1rem;transition:color .18s}
+.hero-learn-more:hover{color:var(--forest)}
 
 .hero-actions{display:flex;align-items:flex-start;gap:1rem;flex-wrap:wrap;margin-bottom:2.2rem}
 
@@ -928,7 +930,7 @@ footer{
 .f-brand{font-family:var(--head);font-size:.92rem;font-weight:700;color:rgba(255,255,255,.5)}
 .f-copy{font-size:.75rem;color:rgba(255,255,255,.2)}
 .f-links{display:flex;gap:1.3rem}
-.f-links a{font-size:.72rem;color:rgba(255,255,255,.3);transition:color .2s;padding:8px 2px;display:inline-block}
+.f-links a{font-size:.72rem;color:rgba(255,255,255,.3);transition:color .2s;padding:8px 2px;min-height:44px;display:inline-flex;align-items:center}
 .f-links a:hover{color:rgba(255,255,255,.65)}
 
 /* ════════════════════════════════════
@@ -1214,7 +1216,7 @@ footer{
 .sk-tags{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.4rem}
 .sk-tag{background:rgba(27,59,62,.08);border:1px solid rgba(27,59,62,.15);border-radius:4px;padding:2px 8px;font-size:.67rem;font-weight:600;color:var(--forest);cursor:pointer}
 .sk-tag:hover{background:var(--coral-lt);color:var(--coral)}
-.submit-btn{width:100%;background:var(--forest);border:none;border-radius:var(--radius-sm);padding:12px;color:white;font-family:var(--body);font-size:.87rem;font-weight:700;cursor:pointer;transition:all .22s;display:flex;align-items:center;justify-content:center;gap:.5rem}
+.submit-btn{width:100%;background:var(--forest);border:none;border-radius:var(--radius-sm);padding:12px;min-height:44px;color:white;font-family:var(--body);font-size:.87rem;font-weight:700;cursor:pointer;transition:all .22s;display:flex;align-items:center;justify-content:center;gap:.5rem}
 .submit-btn:hover{background:var(--forest-dk);transform:translateY(-1px);box-shadow:0 8px 24px rgba(27,59,62,.25)}
 .submit-btn:disabled{background:var(--sage);cursor:not-allowed;transform:none;box-shadow:none}
 
