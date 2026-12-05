@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     .eq('id', id)
     .eq('active', true)
     .maybeSingle()
-  if (!data) return { title: 'Vacante — Candidato®' }
+  if (!data) notFound()
   const co = (data.companies as { company_name?: string })?.company_name || ''
   return {
     title: `${data.title}${co ? ` en ${co}` : ''} — Candidato®`,

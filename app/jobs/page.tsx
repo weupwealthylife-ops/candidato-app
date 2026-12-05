@@ -5,6 +5,7 @@ import Link from 'next/link'
 export const metadata: Metadata = {
   title: 'Vacantes — Candidato®',
   description: 'Todas las vacantes activas en Candidato®. Encuentra tu próximo trabajo en Colombia.',
+  alternates: { canonical: 'https://candidato.com.co/jobs' },
   openGraph: {
     title: 'Vacantes — Candidato®',
     description: 'Todas las vacantes activas en Candidato®. Encuentra tu próximo trabajo en Colombia.',
@@ -74,9 +75,9 @@ export default async function JobsPage({
   ]
 
   return (
-    <div style={{ minHeight: '100vh', backgroundColor: offWhite, fontFamily: "'Inter', system-ui, sans-serif" }}>
+    <div style={{ minHeight: '100vh', backgroundColor: offWhite, fontFamily: "var(--body, 'Instrument Sans', system-ui, sans-serif)" }}>
       {/* Nav */}
-      <div style={{ background: forest, padding: '0 24px', height: 52, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+      <div style={{ background: forest, padding: '0 24px', height: 60, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         <a href="https://candidato.com.co" style={{ color: 'white', fontWeight: 700, fontSize: '13px', letterSpacing: '0.08em', textTransform: 'uppercase', textDecoration: 'none' }}>
           Candidato® ✦
         </a>

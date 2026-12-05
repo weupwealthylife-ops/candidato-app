@@ -54,7 +54,7 @@ export default function Hero() {
             </a>
           </div>
         </div>
-        <a href="#process" style={{ display: 'inline-flex', alignItems: 'center', gap: '.4rem', fontSize: '.82rem', fontWeight: 600, color: 'var(--ink-45)', textDecoration: 'none', margin: '.9rem 0 1rem', transition: 'color .18s' }}
+        <a href="#process" style={{ display: 'inline-flex', alignItems: 'center', gap: '.4rem', fontSize: '.82rem', fontWeight: 600, color: 'var(--ink-45)', textDecoration: 'none', margin: '.9rem 0 1rem', transition: 'color .18s', minHeight: 44, padding: '.5rem 0' }}
           onMouseOver={e => (e.currentTarget.style.color = 'var(--forest)')}
           onMouseOut={e => (e.currentTarget.style.color = 'var(--ink-45)')}>
           {t('↓ Cómo funciona', '↓ How it works')}

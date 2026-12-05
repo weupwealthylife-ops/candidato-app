@@ -241,6 +241,7 @@ export default function AppPage() {
   const [phase, setPhase] = useState<'gate' | 'register' | 'welcome' | 'verify' | 'magic-sent'>('gate')
   const [gateEmail, setGateEmail] = useState('')
   const [gateLoading, setGateLoading] = useState(false)
+  const [gateError, setGateError] = useState('')
   const [foundName, setFoundName] = useState('')
 
   // CV upload
@@ -628,9 +629,10 @@ export default function AppPage() {
   async function checkEmailExists() {
     const email = gateEmail.trim().toLowerCase()
     if (!email || !email.includes('@')) {
-      showToast(t('Email inválido', 'Invalid email'), t('Ingresá un email válido', 'Enter a valid email'), '⚠️')
+      setGateError(t('Ingresá un email válido.', 'Please enter a valid email.'))
       return
     }
+    setGateError('')
     setGateLoading(true)
     try {
       const sb = createClient()
@@ -846,11 +848,13 @@ export default function AppPage() {
                         <input
                           type="email"
                           value={gateEmail}
-                          onChange={(e) => setGateEmail(e.target.value)}
+                          onChange={(e) => { setGateEmail(e.target.value); setGateError('') }}
                           onKeyDown={(e) => { if (e.key === 'Enter') checkEmailExists() }}
                           placeholder={isC ? t('daniela@email.com', 'jane@email.com') : t('ana@empresa.com', 'ana@company.com')}
                           className="ob-gate-input"
+                          style={gateError ? { borderColor: 'var(--coral)' } : {}}
                         />
+                        {gateError && <p style={{ color: 'var(--coral)', fontSize: '.78rem', margin: '.3rem 0 0', lineHeight: 1.4 }}>{gateError}</p>}
                       </div>
                       <div className="fg fg-full">
                         <button className="submit-btn" disabled={gateLoading} onClick={checkEmailExists}>

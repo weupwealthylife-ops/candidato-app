@@ -192,8 +192,11 @@ export default function Register() {
                 <label>{t('Nombre', 'First name')}</label>
                 <input
                   type="text"
+                  name="given-name"
+                  autoComplete="given-name"
                   value={firstName}
                   onChange={e => setFirstName(e.target.value)}
+                  onKeyDown={(e: KeyboardEvent<HTMLInputElement>) => { if (e.key === 'Enter') doStep1() }}
                   placeholder={t('Daniela', 'Jane')}
                 />
               </div>
@@ -201,8 +204,11 @@ export default function Register() {
                 <label>Email</label>
                 <input
                   type="email"
+                  name="email"
+                  autoComplete="email"
                   value={email}
                   onChange={e => setEmail(e.target.value)}
+                  onKeyDown={(e: KeyboardEvent<HTMLInputElement>) => { if (e.key === 'Enter') doStep1() }}
                   placeholder={t('daniela@email.com', 'jane@email.com')}
                 />
               </div>
@@ -244,6 +250,8 @@ export default function Register() {
                 <label>{t('Apellido (opcional)', 'Last name (optional)')}</label>
                 <input
                   type="text"
+                  name="family-name"
+                  autoComplete="family-name"
                   value={lastName}
                   onChange={e => setLastName(e.target.value)}
                   placeholder={t('Martínez', 'Smith')}

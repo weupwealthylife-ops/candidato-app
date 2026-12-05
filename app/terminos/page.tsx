@@ -3,7 +3,8 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Términos y Condiciones — Candidato®',
-  description: 'Términos y condiciones de uso de la plataforma Candidato Colombia.',
+  description: 'Términos y condiciones de uso de la plataforma Candidato®. Conocé las reglas que rigen el uso del servicio de matching de talento en Colombia.',
+  alternates: { canonical: 'https://candidato.com.co/terminos' },
 }
 
 export default function TerminosPage() {

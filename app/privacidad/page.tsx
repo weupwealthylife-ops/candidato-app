@@ -4,6 +4,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Política de Privacidad — Candidato®',
   description: 'Política de privacidad y tratamiento de datos personales de Candidato Colombia, conforme a la Ley 1581 de 2012.',
+  alternates: { canonical: 'https://candidato.com.co/privacidad' },
 }
 
 export default function PrivacidadPage() {

@@ -80,7 +80,7 @@ export default function RenovarPage() {
     <main style={{
       minHeight: '100vh',
       background: '#F5F4F0',
-      fontFamily: 'Inter, system-ui, sans-serif',
+      fontFamily: "var(--body, 'Instrument Sans', system-ui, sans-serif)",
       display: 'flex',
       flexDirection: 'column',
       alignItems: 'center',
@@ -138,7 +138,7 @@ export default function RenovarPage() {
 
       {/* Logo */}
       <div style={{ marginBottom: '1.75rem', textAlign: 'center' }}>
-        <div style={{ fontFamily: 'Georgia, serif', fontWeight: 700, fontSize: '1.2rem', color: 'var(--forest)', letterSpacing: '-.01em' }}>
+        <div style={{ fontFamily: "var(--head, 'Sora', Georgia, serif)", fontWeight: 700, fontSize: '1.2rem', color: 'var(--forest)', letterSpacing: '-.01em' }}>
           Candidato<sup style={{ fontSize: '.55em' }}>®</sup>
         </div>
         <div style={{ fontSize: '.72rem', color: 'var(--ink-45)', marginTop: '2px' }}>
@@ -166,7 +166,7 @@ export default function RenovarPage() {
             <div style={{ width: 64, height: 64, borderRadius: '50%', background: 'var(--pale)', color: 'var(--forest)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem', margin: '0 auto 1rem', border: '2px solid var(--forest)' }}>
               ✓
             </div>
-            <h2 style={{ fontFamily: 'Georgia, serif', fontWeight: 700, fontSize: '1.3rem', color: 'var(--forest)', margin: '0 0 .4rem' }}>
+            <h2 style={{ fontFamily: "var(--head, 'Sora', Georgia, serif)", fontWeight: 700, fontSize: '1.3rem', color: 'var(--forest)', margin: '0 0 .4rem' }}>
               Pago confirmado
             </h2>
             <p style={{ fontSize: '.88rem', color: 'var(--ink-70)', margin: '0 0 .3rem' }}>
@@ -183,7 +183,7 @@ export default function RenovarPage() {
         {!loading && !error && paymentStatus === 'pending' && job && (
           <div style={{ textAlign: 'center', padding: '1.5rem 0' }}>
             <div style={{ fontSize: '2.5rem', marginBottom: '.75rem' }}>⏳</div>
-            <h2 style={{ fontFamily: 'Georgia, serif', fontWeight: 700, fontSize: '1.2rem', color: '#e6a817', margin: '0 0 .5rem' }}>Pago en proceso</h2>
+            <h2 style={{ fontFamily: "var(--head, 'Sora', Georgia, serif)", fontWeight: 700, fontSize: '1.2rem', color: '#e6a817', margin: '0 0 .5rem' }}>Pago en proceso</h2>
             <p style={{ fontSize: '.83rem', color: 'var(--ink-45)', margin: 0, lineHeight: 1.6 }}>
               Estamos verificando tu pago. La renovación se activará automáticamente en minutos.
             </p>
@@ -194,7 +194,7 @@ export default function RenovarPage() {
         {!loading && !error && paymentStatus === 'failure' && job && (
           <div style={{ textAlign: 'center', padding: '1rem 0' }}>
             <div style={{ fontSize: '2rem', marginBottom: '.75rem' }}>❌</div>
-            <h2 style={{ fontFamily: 'Georgia, serif', fontWeight: 700, fontSize: '1.2rem', color: 'var(--coral)', margin: '0 0 .5rem' }}>Pago rechazado</h2>
+            <h2 style={{ fontFamily: "var(--head, 'Sora', Georgia, serif)", fontWeight: 700, fontSize: '1.2rem', color: 'var(--coral)', margin: '0 0 .5rem' }}>Pago rechazado</h2>
             <p style={{ fontSize: '.83rem', color: 'var(--ink-70)', margin: '0 0 1.5rem', lineHeight: 1.6 }}>
               El pago no pudo procesarse. Podés intentarlo nuevamente.
             </p>
@@ -212,7 +212,7 @@ export default function RenovarPage() {
                 {job.company_name ? job.company_name[0].toUpperCase() : '?'}
               </div>
               <div>
-                <h1 style={{ margin: 0, fontFamily: 'Georgia, serif', fontWeight: 700, fontSize: '1.15rem', color: 'var(--ink)', lineHeight: 1.25 }}>
+                <h1 style={{ margin: 0, fontFamily: "var(--head, 'Sora', Georgia, serif)", fontWeight: 700, fontSize: '1.15rem', color: 'var(--ink)', lineHeight: 1.25 }}>
                   {job.title}
                 </h1>
                 <div style={{ fontSize: '.8rem', color: 'var(--ink-70)', marginTop: '.1rem' }}>
