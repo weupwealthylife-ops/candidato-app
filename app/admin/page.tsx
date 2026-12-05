@@ -62,9 +62,7 @@ export default function AdminPage() {
   const [jobs, setJobs] = useState<Row[]>([])
   const [applications, setApplications] = useState<Row[]>([])
   const [preselQueue, setPreselQueue] = useState<Row[]>([])
-  const [preselStatus, setPreselStatusRaw] = useState<Record<string, string>>(() => {
-    try { return JSON.parse(localStorage.getItem('presel_status') || '{}') } catch { return {} }
-  })
+  const [preselStatus, setPreselStatusRaw] = useState<Record<string, string>>({})
   const [loading, setLoading] = useState(false)
   const [tab, setTab] = useState<'overview' | 'candidates' | 'companies' | 'jobs' | 'applications' | 'preseleccion'>('overview')
   const [candSearch, setCandSearch] = useState('')
@@ -75,12 +73,13 @@ export default function AdminPage() {
   async function load() {
     setLoading(true)
     const sb = createClient()
-    const [c, co, j, a, pq] = await Promise.all([
+    const [c, co, j, a, pq, ps] = await Promise.all([
       sb.from('candidates').select('id,name,email,area,city,modality,experience,skills,cv_url,created_at').order('created_at', { ascending: false }).limit(200),
       sb.from('companies').select('id,company_name,email,industry,city,looking_for_areas,created_at').order('created_at', { ascending: false }).limit(200),
       sb.from('jobs').select('id,title,area,city,modality,salary_range,active,plan,views,closes_at,created_at,companies(company_name)').order('created_at', { ascending: false }).limit(200),
       sb.from('applications').select('id,status,applied_at,candidates(name,email),jobs(title)').order('applied_at', { ascending: false }).limit(200),
       sb.from('jobs').select('id,title,area,city,description,active,created_at,companies(company_name,email)').eq('plan', 'preseleccion').order('created_at', { ascending: false }),
+      sb.from('preselection_status').select('job_id,status'),
     ])
     setCandidates(c.data || [])
     setCompanies(co.data || [])
@@ -96,6 +95,15 @@ export default function AdminPage() {
       company: (r.companies as { company_name?: string })?.company_name || '—',
       company_email: (r.companies as { email?: string })?.email || '—',
     })))
+    // Load statuses: Supabase table (if it exists) → fall back to localStorage
+    if (ps.data && ps.data.length > 0) {
+      const fromDB: Record<string, string> = {}
+      ps.data.forEach((row: { job_id: string; status: string }) => { fromDB[row.job_id] = row.status })
+      setPreselStatusRaw(fromDB)
+    } else if (ps.error) {
+      // Table may not exist yet — migrate from localStorage
+      try { setPreselStatusRaw(JSON.parse(localStorage.getItem('presel_status') || '{}')) } catch { /* ignore */ }
+    }
     setLoading(false)
   }
 
@@ -104,11 +112,19 @@ export default function AdminPage() {
   function setPreselStatus(updater: (prev: Record<string, string>) => Record<string, string>) {
     setPreselStatusRaw(prev => {
       const next = updater(prev)
-      try { localStorage.setItem('presel_status', JSON.stringify(next)) } catch { /* ignore */ }
       const changedKey = Object.keys(next).find(k => next[k] !== prev[k])
       if (changedKey) {
         const labels: Record<string, string> = { pending: 'Pendiente', in_progress: 'En progreso', completed: 'Completado' }
         showToast(`Estado: ${labels[next[changedKey]] || next[changedKey]}`, 'info')
+        // Persist to Supabase; fall back to localStorage silently
+        const sb = createClient()
+        sb.from('preselection_status')
+          .upsert({ job_id: changedKey, status: next[changedKey], updated_at: new Date().toISOString() }, { onConflict: 'job_id' })
+          .then(({ error }: { error: unknown }) => {
+            if (error) {
+              try { localStorage.setItem('presel_status', JSON.stringify(next)) } catch { /* ignore */ }
+            }
+          })
       }
       return next
     })

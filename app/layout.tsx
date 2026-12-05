@@ -60,6 +60,36 @@ export default function RootLayout({
   return (
     <html lang="es" className={`${sora.variable} ${instrumentSans.variable}`}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'Organization',
+                '@id': 'https://candidato.com.co/#organization',
+                name: 'Candidato',
+                url: 'https://candidato.com.co',
+                logo: { '@type': 'ImageObject', url: 'https://candidato.com.co/bird-logo.png', width: 128, height: 128 },
+                description: 'Plataforma de matching inteligente de talento en Colombia.',
+                address: { '@type': 'PostalAddress', addressLocality: 'Cali', addressCountry: 'CO' },
+                contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', availableLanguage: ['Spanish'] },
+              },
+              {
+                '@type': 'WebSite',
+                '@id': 'https://candidato.com.co/#website',
+                url: 'https://candidato.com.co',
+                name: 'Candidato',
+                publisher: { '@id': 'https://candidato.com.co/#organization' },
+                potentialAction: {
+                  '@type': 'SearchAction',
+                  target: { '@type': 'EntryPoint', urlTemplate: 'https://candidato.com.co/jobs?q={search_term_string}' },
+                  'query-input': 'required name=search_term_string',
+                },
+              },
+            ],
+          }) }}
+        />
         {children}
         {/* LinkedIn Insight Tag — set NEXT_PUBLIC_LINKEDIN_PARTNER_ID in env */}
         {LI_PARTNER_ID && (
