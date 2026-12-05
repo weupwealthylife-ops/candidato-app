@@ -16,7 +16,7 @@ export default function Footer() {
       <div className="f-links">
         <a href="#process">{t('Proceso', 'Process')}</a>
         <a href="/app">{t('Candidatos', 'Candidates')}</a>
-        <a href="#pricing">{t('Empresas', 'Companies')}</a>
+        <a href="#for-companies">{t('Empresas', 'Companies')}</a>
         <a href="#contact">{t('Contacto', 'Contact')}</a>
         <a href="/privacidad" style={{ opacity: .6 }}>{t('Privacidad', 'Privacy')}</a>
         <a href="/terminos" style={{ opacity: .6 }}>{t('Términos', 'Terms')}</a>

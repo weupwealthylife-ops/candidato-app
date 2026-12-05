@@ -54,6 +54,11 @@ export default function Hero() {
             </a>
           </div>
         </div>
+        <a href="#process" style={{ display: 'inline-flex', alignItems: 'center', gap: '.4rem', fontSize: '.82rem', fontWeight: 600, color: 'var(--ink-45)', textDecoration: 'none', margin: '.9rem 0 1rem', transition: 'color .18s' }}
+          onMouseOver={e => (e.currentTarget.style.color = 'var(--forest)')}
+          onMouseOut={e => (e.currentTarget.style.color = 'var(--ink-45)')}>
+          {t('↓ Cómo funciona', '↓ How it works')}
+        </a>
         <div style={{ display: 'flex', alignItems: 'center', gap: '.6rem', marginBottom: '1.2rem', flexWrap: 'wrap' }}>
           <div style={{ display: 'flex', alignItems: 'center' }}>
             {[['D','#EA6440'],['A','#1B3B3E'],['C','#264D51'],['M','#4A6FA5']].map(([init, bg], i) => (

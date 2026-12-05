@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from 'next'
 import { Instrument_Sans, Sora } from 'next/font/google'
-import { Analytics } from '@vercel/analytics/next'
 import Script from 'next/script'
 import './globals.css'
 
@@ -61,8 +60,7 @@ export default function RootLayout({
     <html lang="es" className={`${sora.variable} ${instrumentSans.variable}`}>
       <body>
         {children}
-        <Analytics />
-        {/* LinkedIn Insight Tag — set NEXT_PUBLIC_LINKEDIN_PARTNER_ID in Vercel */}
+        {/* LinkedIn Insight Tag — set NEXT_PUBLIC_LINKEDIN_PARTNER_ID in env */}
         {LI_PARTNER_ID && (
           <Script id="li-insight" strategy="afterInteractive">{`
             _linkedin_partner_id="${LI_PARTNER_ID}";
