@@ -46,7 +46,7 @@ export default function ForCompanies() {
       <div style={{ maxWidth: 1100, margin: '0 auto', position: 'relative', zIndex: 1 }}>
         {/* Header */}
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
-          <span style={{ fontSize: '.72rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.1em', color: 'var(--coral)', marginBottom: '.8rem', display: 'block' }}>
+          <span style={{ fontSize: '.76rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.1em', color: 'var(--coral)', marginBottom: '.8rem', display: 'block' }}>
             {t('Para empresas', 'For companies')}
           </span>
           <h2 style={{ fontFamily: 'var(--head)', fontSize: 'clamp(2rem,5vw,3rem)', fontWeight: 800, color: 'white', lineHeight: 1.15, margin: '0 auto .9rem' }}>
@@ -75,7 +75,7 @@ export default function ForCompanies() {
 
         {/* How it works steps */}
         <div style={{ background: 'rgba(255,255,255,.06)', borderRadius: 16, padding: '1.8rem 2rem', marginBottom: '2.5rem', border: '1px solid rgba(255,255,255,.1)' }}>
-          <div style={{ fontSize: '.72rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.08em', color: 'rgba(255,255,255,.45)', marginBottom: '1.2rem' }}>
+          <div style={{ fontSize: '.76rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.08em', color: 'rgba(255,255,255,.45)', marginBottom: '1.2rem' }}>
             {t('El proceso — en 4 pasos', 'The process — in 4 steps')}
           </div>
           <div style={{ display: 'flex', gap: '0', flexWrap: 'wrap' }}>

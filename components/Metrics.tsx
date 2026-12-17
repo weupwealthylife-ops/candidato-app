@@ -38,7 +38,7 @@ function AnimatedStat({ target, suffix = '', prefix = '', label, sub }: { target
         {prefix}{target < 100 ? val : val.toLocaleString('es-CO')}{suffix}
       </div>
       <div className="m-label" style={{ marginBottom: '.3rem' }}>{label}</div>
-      {sub && <div style={{ fontSize: '.72rem', color: 'var(--ink-45)' }}>{sub}</div>}
+      {sub && <div style={{ fontSize: '.76rem', color: 'var(--ink-45)' }}>{sub}</div>}
     </div>
   )
 }

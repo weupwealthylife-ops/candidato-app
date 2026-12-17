@@ -54,7 +54,7 @@ export default function Testimonials() {
                 </div>
                 <div>
                   <div style={{ fontWeight: 700, fontSize: '.83rem', color: 'var(--ink)' }}>{t2.name}</div>
-                  <div style={{ fontSize: '.73rem', color: 'var(--ink-45)' }}>{t(t2.role_es, t2.role_en)}</div>
+                  <div style={{ fontSize: '.76rem', color: 'var(--ink-45)' }}>{t(t2.role_es, t2.role_en)}</div>
                 </div>
               </div>
             </div>

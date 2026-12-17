@@ -221,7 +221,7 @@ export default function Register() {
               </div>
 
               {error && (
-                <p style={{ color: 'var(--coral)', fontSize: '.8rem', marginBottom: '.5rem' }}>{error}</p>
+                <p role="alert" style={{ color: 'var(--coral)', fontSize: '.8rem', marginBottom: '.5rem' }}>{error}</p>
               )}
               <button type="button" className="sub-btn" onClick={doStep1}>
                 <span>{t('Continuar', 'Continue')}</span>

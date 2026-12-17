@@ -62,7 +62,7 @@ export default function Hero() {
         <div style={{ display: 'flex', alignItems: 'center', gap: '.6rem', marginBottom: '1.2rem', flexWrap: 'wrap' }}>
           <div style={{ display: 'flex', alignItems: 'center' }}>
             {[['D','#EA6440'],['A','#1B3B3E'],['C','#264D51'],['M','#4A6FA5']].map(([init, bg], i) => (
-              <span key={i} style={{ width: 28, height: 28, borderRadius: '50%', background: bg, color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '.62rem', fontWeight: 800, marginLeft: i > 0 ? -8 : 0, border: '2px solid white', zIndex: 4 - i, position: 'relative', fontFamily: 'var(--body)' }}>{init}</span>
+              <span key={i} style={{ width: 28, height: 28, borderRadius: '50%', background: bg, color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '.75rem', fontWeight: 800, marginLeft: i > 0 ? -8 : 0, border: '2px solid white', zIndex: 4 - i, position: 'relative', fontFamily: 'var(--body)' }}>{init}</span>
             ))}
           </div>
           <span style={{ fontSize: '.78rem', color: 'var(--ink-70)', lineHeight: 1.4 }}>

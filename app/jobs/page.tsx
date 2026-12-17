@@ -77,15 +77,15 @@ export default async function JobsPage({
   return (
     <div style={{ minHeight: '100vh', backgroundColor: offWhite, fontFamily: "var(--body, 'Instrument Sans', system-ui, sans-serif)" }}>
       {/* Nav */}
-      <div style={{ background: forest, padding: '0 24px', height: 60, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        <a href="https://candidato.com.co" style={{ color: 'white', fontWeight: 700, fontSize: '13px', letterSpacing: '0.08em', textTransform: 'uppercase', textDecoration: 'none' }}>
+      <div className="jobs-topnav" style={{ background: forest, padding: '0 24px', height: 60, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+        <a href="https://candidato.com.co" style={{ color: 'white', fontWeight: 700, fontSize: '13px', letterSpacing: '0.08em', textTransform: 'uppercase', textDecoration: 'none', flexShrink: 1, minWidth: 0 }}>
           Candidato® ✦
         </a>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-          <Link href="/empresas/dashboard" style={{ color: 'rgba(255,255,255,.65)', fontSize: '12px', fontWeight: 600, textDecoration: 'none', letterSpacing: '0.02em', whiteSpace: 'nowrap', padding: '10px 4px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexShrink: 0 }}>
+          <Link href="/empresas/dashboard" className="jobs-topnav-link" style={{ color: 'rgba(255,255,255,.65)', fontSize: '12px', fontWeight: 600, textDecoration: 'none', letterSpacing: '0.02em', whiteSpace: 'nowrap', padding: '10px 4px' }}>
             Panel empresa
           </Link>
-          <a href="/app" style={{ background: coral, color: 'white', borderRadius: '8px', padding: '10px 14px', fontSize: '13px', fontWeight: 700, textDecoration: 'none', whiteSpace: 'nowrap' }}>
+          <a href="/app" className="jobs-topnav-btn" style={{ background: coral, color: 'white', borderRadius: '8px', padding: '10px 14px', fontSize: '13px', fontWeight: 700, textDecoration: 'none', whiteSpace: 'nowrap' }}>
             Postularme gratis →
           </a>
         </div>
