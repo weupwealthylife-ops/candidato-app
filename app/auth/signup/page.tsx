@@ -189,7 +189,7 @@ export default function SignupPage() {
               </p>
 
               <div style={{ textAlign: 'center', marginTop: '2rem', paddingTop: '1.5rem', borderTop: '1px solid #eaeae6' }}>
-                <Link href="/" style={{ fontFamily: 'var(--body)', fontSize: '.83rem', color: '#6a8a8a', textDecoration: 'none' }}>
+                <Link href="/" style={{ fontFamily: 'var(--body)', fontSize: '.83rem', color: '#6a8a8a', textDecoration: 'none', display: 'inline-block', padding: '14px 8px' }}>
                   ← Volver al inicio
                 </Link>
               </div>
