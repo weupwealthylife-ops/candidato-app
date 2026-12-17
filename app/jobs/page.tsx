@@ -82,10 +82,10 @@ export default async function JobsPage({
           Candidato® ✦
         </a>
         <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-          <Link href="/empresas/dashboard" style={{ color: 'rgba(255,255,255,.65)', fontSize: '12px', fontWeight: 600, textDecoration: 'none', letterSpacing: '0.02em' }}>
+          <Link href="/empresas/dashboard" style={{ color: 'rgba(255,255,255,.65)', fontSize: '12px', fontWeight: 600, textDecoration: 'none', letterSpacing: '0.02em', whiteSpace: 'nowrap', padding: '10px 4px' }}>
             Panel empresa
           </Link>
-          <a href="/app" style={{ background: coral, color: 'white', borderRadius: '8px', padding: '6px 14px', fontSize: '13px', fontWeight: 700, textDecoration: 'none' }}>
+          <a href="/app" style={{ background: coral, color: 'white', borderRadius: '8px', padding: '10px 14px', fontSize: '13px', fontWeight: 700, textDecoration: 'none', whiteSpace: 'nowrap' }}>
             Postularme gratis →
           </a>
         </div>
@@ -111,18 +111,18 @@ export default async function JobsPage({
                 defaultValue={q}
                 placeholder="Buscar por cargo, área o ciudad…"
                 style={{
-                  flex: 1, padding: '10px 14px', borderRadius: '10px', border: '1.5px solid #ddd',
+                  flex: 1, padding: '12px 14px', borderRadius: '10px', border: '1.5px solid #ddd',
                   fontSize: '14px', fontFamily: 'inherit', outline: 'none', background: 'white',
                 }}
               />
               <button
                 type="submit"
-                style={{ background: forest, color: 'white', border: 'none', borderRadius: '10px', padding: '10px 20px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}
+                style={{ background: forest, color: 'white', border: 'none', borderRadius: '10px', padding: '12px 20px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}
               >
                 Buscar
               </button>
               {q && (
-                <Link href="/jobs" style={{ padding: '10px 14px', borderRadius: '10px', border: '1.5px solid #ddd', fontSize: '14px', color: '#666', textDecoration: 'none', background: 'white', display: 'flex', alignItems: 'center' }}>
+                <Link href="/jobs" style={{ padding: '12px 14px', borderRadius: '10px', border: '1.5px solid #ddd', fontSize: '14px', color: '#666', textDecoration: 'none', background: 'white', display: 'flex', alignItems: 'center' }}>
                   ✕
                 </Link>
               )}
