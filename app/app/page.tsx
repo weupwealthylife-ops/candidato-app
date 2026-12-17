@@ -4445,7 +4445,7 @@ function PostJobView({ userEmail, onSuccess, t }: {
             {t('Top 5 candidatos validados por nuestro equipo.', 'Top 5 candidates validated by our team.')}
           </div>
           <div style={{ marginTop: '.4rem', fontSize: '.72rem', fontWeight: 700, color: 'var(--forest)' }}>
-            {t('Desde $800.000 COP/mes', 'From $800,000 COP/mo')}
+            {t('Desde $800.000 COP por vacante', 'From $800,000 COP per listing')}
           </div>
         </button>
       </div>

@@ -51,8 +51,7 @@ const PRESELECCION_PLANS = [
   {
     qty: 1,
     price: '800.000',
-    priceSuffix: { es: '/mes', en: '/mo' },
-    label: { es: '1 vacante · por mes', en: '1 listing · per month' },
+    label: { es: '1 vacante · vigencia 1 mes', en: '1 listing · valid 1 month' },
     badge: null,
     features: {
       es: [
@@ -60,7 +59,7 @@ const PRESELECCION_PLANS = [
         'Verificación de experiencia laboral',
         'Evaluación de conocimientos del área',
         'Verificación de entorno y referencias',
-        'Top 5 candidatos ideales entregados',
+        'Informe con el top 3 a 5 y recomendaciones',
         'Soporte dedicado por WhatsApp',
       ],
       en: [
@@ -68,7 +67,7 @@ const PRESELECCION_PLANS = [
         'Work experience verification',
         'Area knowledge assessment',
         'Background & reference check',
-        'Top 5 ideal candidates delivered',
+        'Report with the top 3 to 5 and recommendations',
         'Dedicated WhatsApp support',
       ],
     },
@@ -79,14 +78,13 @@ const PRESELECCION_PLANS = [
   {
     qty: 2,
     price: '1.400.000',
-    priceSuffix: { es: '/mes', en: '/mo' },
-    label: { es: '2 vacantes · por mes', en: '2 listings · per month' },
+    label: { es: '2 vacantes · vigencia 1 mes', en: '2 listings · valid 1 month' },
     badge: { es: 'Más popular', en: 'Most popular' },
     features: {
       es: [
         'Todo lo de 1 vacante',
         'Segunda vacante con descuento',
-        'Top 5 candidatos por vacante',
+        'Top 3 a 5 candidatos por vacante',
         'Informe comparativo de perfiles',
         'Entrega en 48 h hábiles',
         'Ahorrás $200.000 COP',
@@ -94,7 +92,7 @@ const PRESELECCION_PLANS = [
       en: [
         'Everything in 1 listing',
         'Second listing at a discount',
-        'Top 5 candidates per listing',
+        'Top 3 to 5 candidates per listing',
         'Comparative profile report',
         'Delivery in 48 business hours',
         'Save $200,000 COP',
@@ -106,9 +104,8 @@ const PRESELECCION_PLANS = [
   },
   {
     qty: 3,
-    price: '2.400.000',
-    priceSuffix: { es: '/mes', en: '/mo' },
-    label: { es: '3 vacantes · por mes', en: '3 listings · per month' },
+    price: '2.000.000',
+    label: { es: '3 vacantes · vigencia 1 mes', en: '3 listings · valid 1 month' },
     badge: null,
     features: {
       es: [
@@ -117,7 +114,7 @@ const PRESELECCION_PLANS = [
         'Prioridad en entrega',
         'Acceso a candidatos Top 1%',
         'Reemplazo gratuito si no hay match',
-        'Ahorrás $600.000 COP',
+        'Ahorrás $400.000 COP',
       ],
       en: [
         'Everything in 2 listings',
@@ -125,7 +122,7 @@ const PRESELECCION_PLANS = [
         'Priority delivery',
         'Access to Top 1% candidates',
         'Free replacement if no match',
-        'Save $600,000 COP',
+        'Save $400,000 COP',
       ],
     },
     featured: false,
@@ -309,14 +306,7 @@ export default function Pricing() {
             <div className="pcn">{t(plan.label.es, plan.label.en)}</div>
             <div className="pca">
               <sup>$</sup>{plan.price}
-              {(() => {
-                const suffix = 'priceSuffix' in plan ? (plan.priceSuffix as { es: string; en: string }) : null
-                return suffix ? (
-                  <span style={{ fontSize: '.9rem', fontWeight: 600, opacity: .7, marginLeft: 2 }}>
-                    {lang === 'es' ? suffix.es : suffix.en}
-                  </span>
-                ) : null
-              })()}
+              {/* Precio por paquete, vigencia de 1 mes */}
               <span> COP</span>
             </div>
             <div className="pcd" />
