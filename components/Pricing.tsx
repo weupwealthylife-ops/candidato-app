@@ -63,6 +63,16 @@ const PRESELECCION_PLANS = [
     cta: { es: 'Contratar 2 vacantes', en: 'Get 2 listings' },
     href: 'https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselección%20para%202%20vacantes%20en%20candidato.com.co',
   },
+  {
+    qty: 3,
+    price: '2.000.000',
+    label: { es: '3 vacantes', en: '3 listings' },
+    badge: { es: 'Ahorrás $400.000', en: 'Save $400,000' },
+    features: PRESELECCION_FEATURES,
+    featured: false,
+    cta: { es: 'Contratar 3 vacantes', en: 'Get 3 listings' },
+    href: 'https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselección%20para%203%20vacantes%20en%20candidato.com.co',
+  },
 ]
 
 export default function Pricing() {
