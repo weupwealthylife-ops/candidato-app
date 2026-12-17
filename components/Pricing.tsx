@@ -51,8 +51,8 @@ const PRESELECCION_PLANS = [
   {
     qty: 1,
     price: '800.000',
-    priceSuffix: { es: '/mes', en: '/mo' },
-    label: { es: '1 vacante · por mes', en: '1 listing · per month' },
+    priceSuffix: { es: ' · 1 mes', en: ' · 1 month' },
+    label: { es: '1 vacante', en: '1 listing' },
     badge: null,
     features: {
       es: [
@@ -79,8 +79,8 @@ const PRESELECCION_PLANS = [
   {
     qty: 2,
     price: '1.400.000',
-    priceSuffix: { es: '/mes', en: '/mo' },
-    label: { es: '2 vacantes · por mes', en: '2 listings · per month' },
+    priceSuffix: { es: ' · 1 mes', en: ' · 1 month' },
+    label: { es: '2 vacantes', en: '2 listings' },
     badge: { es: 'Más popular', en: 'Most popular' },
     features: {
       es: [
@@ -106,9 +106,9 @@ const PRESELECCION_PLANS = [
   },
   {
     qty: 3,
-    price: '2.400.000',
-    priceSuffix: { es: '/mes', en: '/mo' },
-    label: { es: '3 vacantes · por mes', en: '3 listings · per month' },
+    price: '2.000.000',
+    priceSuffix: { es: ' · 1 mes', en: ' · 1 month' },
+    label: { es: '3 vacantes', en: '3 listings' },
     badge: null,
     features: {
       es: [
@@ -117,7 +117,7 @@ const PRESELECCION_PLANS = [
         'Prioridad en entrega',
         'Acceso a candidatos Top 1%',
         'Reemplazo gratuito si no hay match',
-        'Ahorrás $600.000 COP',
+        'Ahorrás $400.000 COP',
       ],
       en: [
         'Everything in 2 listings',
@@ -125,7 +125,7 @@ const PRESELECCION_PLANS = [
         'Priority delivery',
         'Access to Top 1% candidates',
         'Free replacement if no match',
-        'Save $600,000 COP',
+        'Save $400,000 COP',
       ],
     },
     featured: false,
