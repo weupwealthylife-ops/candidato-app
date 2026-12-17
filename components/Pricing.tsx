@@ -51,86 +51,54 @@ const PRESELECCION_PLANS = [
   {
     qty: 1,
     price: '800.000',
-    priceSuffix: { es: '/mes', en: '/mo' },
-    label: { es: '1 vacante · por mes', en: '1 listing · per month' },
+    label: { es: '1 vacante · vigencia 1 mes', en: '1 listing · valid 1 month' },
     badge: null,
     features: {
       es: [
-        'Validación completa de perfil',
-        'Verificación de experiencia laboral',
-        'Evaluación de conocimientos del área',
-        'Verificación de entorno y referencias',
-        'Top 5 candidatos ideales entregados',
+        'Publicación en canales especializados',
+        'Contacto directo con los candidatos filtrados',
+        'Validación personal, laboral y de antecedentes',
+        'Pruebas técnicas o de conocimientos',
+        'Informe con el top 3 a 5 y recomendaciones',
         'Soporte dedicado por WhatsApp',
       ],
       en: [
-        'Full profile validation',
-        'Work experience verification',
-        'Area knowledge assessment',
-        'Background & reference check',
-        'Top 5 ideal candidates delivered',
+        'Posting on specialized channels',
+        'Direct contact with screened candidates',
+        'Personal, employment and background checks',
+        'Technical or knowledge tests',
+        'Report with the top 3 to 5 and recommendations',
         'Dedicated WhatsApp support',
       ],
     },
     featured: false,
     cta: { es: 'Contratar servicio', en: 'Get started' },
-    href: 'https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselección%20y%20Validación%20para%201%20vacante%20en%20candidato.com.co',
+    href: 'https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselecci%C3%B3n%20para%201%20vacante%20en%20candidato.com.co',
   },
   {
     qty: 2,
-    price: '1.400.000',
-    priceSuffix: { es: '/mes', en: '/mo' },
-    label: { es: '2 vacantes · por mes', en: '2 listings · per month' },
+    price: '1.200.000',
+    label: { es: '2 vacantes · vigencia 1 mes', en: '2 listings · valid 1 month' },
     badge: { es: 'Más popular', en: 'Most popular' },
     features: {
       es: [
-        'Todo lo de 1 vacante',
-        'Segunda vacante con descuento',
-        'Top 5 candidatos por vacante',
+        'Todo lo de 1 vacante, para cada vacante',
+        'Informe con el top 3 a 5 por vacante',
         'Informe comparativo de perfiles',
         'Entrega en 48 h hábiles',
-        'Ahorrás $200.000 COP',
+        'Ahorrás $400.000 COP',
       ],
       en: [
-        'Everything in 1 listing',
-        'Second listing at a discount',
-        'Top 5 candidates per listing',
+        'Everything in 1 listing, for each listing',
+        'Top 3 to 5 report per listing',
         'Comparative profile report',
         'Delivery in 48 business hours',
-        'Save $200,000 COP',
+        'Save $400,000 COP',
       ],
     },
     featured: true,
     cta: { es: 'Contratar 2 vacantes', en: 'Get 2 listings' },
-    href: 'https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselección%20y%20Validación%20para%202%20vacantes%20en%20candidato.com.co',
-  },
-  {
-    qty: 3,
-    price: '2.400.000',
-    priceSuffix: { es: '/mes', en: '/mo' },
-    label: { es: '3 vacantes · por mes', en: '3 listings · per month' },
-    badge: null,
-    features: {
-      es: [
-        'Todo lo de 2 vacantes',
-        'Tercera vacante incluida',
-        'Prioridad en entrega',
-        'Acceso a candidatos Top 1%',
-        'Reemplazo gratuito si no hay match',
-        'Ahorrás $600.000 COP',
-      ],
-      en: [
-        'Everything in 2 listings',
-        'Third listing included',
-        'Priority delivery',
-        'Access to Top 1% candidates',
-        'Free replacement if no match',
-        'Save $600,000 COP',
-      ],
-    },
-    featured: false,
-    cta: { es: 'Contratar 3 vacantes', en: 'Get 3 listings' },
-    href: 'https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselección%20y%20Validación%20para%203%20vacantes%20en%20candidato.com.co',
+    href: 'https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselecci%C3%B3n%20para%202%20vacantes%20en%20candidato.com.co',
   },
 ]
 
@@ -252,14 +220,14 @@ export default function Pricing() {
               </div>
               <p style={{ fontSize: '.84rem', color: 'var(--ink-70)', margin: '0 0 .75rem', lineHeight: 1.6, maxWidth: 500 }}>
                 {t(
-                  'Nuestro equipo valida candidatos: perfil, experiencia, conocimientos y entorno. Te entregamos los top 5 listos para entrevistar — con su Match Graph personalizado.',
-                  'Our team validates candidates: profile, experience, knowledge, and background. We deliver the top 5 ready to interview — with their personalized Match Graph.',
+                  'Nuestro equipo valida candidatos: perfil, experiencia, conocimientos y entorno. Te entregamos el top 3 a 5 listo para entrevistar — con su Match Graph personalizado.',
+                  'Our team validates candidates: profile, experience, knowledge, and background. We deliver the top 3 to 5 ready to interview — with their personalized Match Graph.',
                 )}
               </p>
               <div style={{ display: 'flex', gap: '1.1rem', flexWrap: 'wrap', marginBottom: '.7rem' }}>
                 {[
                   t('✓ Validación completa', '✓ Full validation'),
-                  t('✓ Top 5 candidatos', '✓ Top 5 candidates'),
+                  t('✓ Top 3 a 5 candidatos', '✓ Top 3 to 5 candidates'),
                   t('✓ Entrega en 48h', '✓ 48h delivery'),
                   t('✓ Reemplazo sin costo', '✓ Free replacement'),
                 ].map(f => (
@@ -356,8 +324,8 @@ export default function Pricing() {
         ) : (
           <>
             {t(
-              '¿Tenés más de 3 vacantes o querés una demo? ',
-              'More than 3 roles or want a demo? ',
+              '¿Tenés más de 2 vacantes o querés una demo? ',
+              'More than 2 roles or want a demo? ',
             )}
             <a
               href="https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20una%20demo%20del%20servicio%20de%20Preselección%20de%20candidato.com.co"
