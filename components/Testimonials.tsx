@@ -35,7 +35,7 @@ const TESTIMONIALS = [
 export default function Testimonials() {
   const { t } = useLang()
   return (
-    <section id="testimonials" style={{ background: 'var(--cream)', padding: '5rem 0' }}>
+    <section id="testimonials" style={{ background: 'var(--cream)', padding: '5rem max(5vw,28px)' }}>
       <div className="sec-inner">
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
           <span className="sec-eye">{t('Testimonios', 'Testimonials')}</span>
@@ -54,7 +54,7 @@ export default function Testimonials() {
                 </div>
                 <div>
                   <div style={{ fontWeight: 700, fontSize: '.83rem', color: 'var(--ink)' }}>{t2.name}</div>
-                  <div style={{ fontSize: '.73rem', color: 'var(--ink-45)' }}>{t(t2.role_es, t2.role_en)}</div>
+                  <div style={{ fontSize: '.76rem', color: 'var(--ink-45)' }}>{t(t2.role_es, t2.role_en)}</div>
                 </div>
               </div>
             </div>

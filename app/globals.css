@@ -33,7 +33,7 @@
    RESET
 ════════════════════════════════════ */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:66px;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:66px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 body{font-family:var(--body);background:var(--cream);color:var(--ink);overflow-x:hidden;line-height:1.6}
 a{text-decoration:none;color:inherit}
 img,svg{display:block;max-width:100%}
@@ -209,7 +209,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,.btn:focus-visible
 .hmv-ico{width:34px;height:34px;border-radius:9px;background:var(--pale);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
 .hmv-body{flex:1;min-width:0}
 .hmv-job{font-family:var(--body);font-weight:700;font-size:.82rem;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hmv-co{font-family:var(--body);font-size:.72rem;color:var(--ink-45);margin-top:1px}
+.hmv-co{font-family:var(--body);font-size:.76rem;color:var(--ink-45);margin-top:1px}
 .hmv-pct{font-family:var(--head);font-weight:800;font-size:.88rem;color:var(--forest);background:var(--pale);border-radius:50px;padding:3px 10px;white-space:nowrap;flex-shrink:0}
 
 /* ── iPhone Mockup ── */
@@ -383,7 +383,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,.btn:focus-visible
 ════════════════════════════════════ */
 .sec{padding:4rem max(5vw,28px)}
 .sec-inner{max-width:1120px;margin:0 auto}
-.sec-eye{display:block;font-size:.66rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--coral);margin-bottom:.85rem}
+.sec-eye{display:block;font-size:.75rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--coral);margin-bottom:.85rem}
 .sec-h2{font-family:var(--head);font-size:clamp(1.9rem,3vw,2.9rem);font-weight:800;line-height:1.06;letter-spacing:-.04em;color:var(--ink)}
 .sec-h2.wh{color:var(--white)}
 .sec-sub{font-size:.93rem;color:var(--ink-70);line-height:1.75;max-width:440px;margin-top:.7rem;font-weight:400}
@@ -727,7 +727,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,.btn:focus-visible
   display:inline-flex;align-items:center;gap:6px;
   background:var(--coral-lt);color:var(--coral);
   border-radius:50px;padding:4px 12px;
-  font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
   margin-bottom:.75rem;
 }
 .gate-badge::before{content:'';width:5px;height:5px;background:var(--coral);border-radius:50%;animation:blink 2s infinite}
@@ -760,13 +760,13 @@ button:focus-visible,input:focus-visible,select:focus-visible,.btn:focus-visible
 }
 .form-hd{margin-bottom:1.4rem}
 .form-hd h3{font-family:var(--head);font-size:1.05rem;font-weight:700;color:var(--ink);margin-bottom:.2rem;letter-spacing:-.02em}
-.form-hd p{font-size:.72rem;color:var(--ink-45)}
+.form-hd p{font-size:.75rem;color:var(--ink-45)}
 .frow{display:grid;grid-template-columns:1fr 1fr;gap:.65rem}
 .fg{margin-bottom:.65rem}
-.fg label{display:block;font-size:.67rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-45);margin-bottom:.28rem}
+.fg label{display:block;font-size:.75rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-45);margin-bottom:.28rem}
 .fg input,.fg select,.fg textarea{
   width:100%;background:var(--white);border:1px solid var(--line);border-radius:7px;
-  padding:9px 11px;color:var(--ink);font-family:var(--body);font-size:.83rem;
+  padding:9px 11px;min-height:44px;color:var(--ink);font-family:var(--body);font-size:.83rem;
   outline:none;transition:border-color .2s;-webkit-appearance:none;
 }
 .fg textarea{resize:none;min-height:80px;line-height:1.55}
@@ -796,7 +796,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,.btn:focus-visible
   display:flex;align-items:center;justify-content:center;gap:8px;
 }
 .sub-btn:hover{background:var(--forest-dk);transform:translateY(-1px);box-shadow:0 10px 28px rgba(27,59,62,.28)}
-.form-note{font-size:.65rem;color:var(--ink-45);text-align:center;margin-top:.6rem}
+.form-note{font-size:.75rem;color:var(--ink-45);text-align:center;margin-top:.6rem}
 .success-box{display:none;text-align:center;padding:1.8rem 0}
 .success-ico{font-size:2.4rem;margin-bottom:.8rem}
 .success-title{font-family:var(--head);font-size:1.2rem;font-weight:700;color:var(--ink);margin-bottom:.4rem;letter-spacing:-.02em}
@@ -833,7 +833,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,.btn:focus-visible
   transform:scale(1.03);box-shadow:0 20px 56px rgba(27,59,62,.28);
 }
 @keyframes floatCard{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-.pce{font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--coral);margin-bottom:.35rem}
+.pce{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--coral);margin-bottom:.35rem}
 .pc.feat .pce{color:rgba(213,227,228,.7)}
 .pcn{font-family:var(--head);font-weight:700;font-size:1.1rem;color:var(--ink);margin-bottom:.85rem;letter-spacing:-.02em}
 .pc.feat .pcn{color:var(--white)}
@@ -911,10 +911,22 @@ button:focus-visible,input:focus-visible,select:focus-visible,.btn:focus-visible
 
 /* Label under button */
 .cc-label{
-  font-size:.6rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  font-size:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
   color:rgba(255,255,255,.38);transition:color .2s;
 }
 .cc-btn-wrap:hover .cc-label{color:rgba(255,255,255,.7)}
+
+/* ════════════════════════════════════
+   JOBS PAGE NAV (responsive)
+════════════════════════════════════ */
+.jobs-topnav{box-sizing:border-box}
+.jobs-topnav-btn{display:inline-flex;align-items:center;min-height:44px}
+.jobs-topnav-link{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:640px){
+  .jobs-topnav{padding:0 14px!important}
+  .jobs-topnav-btn{padding:8px 10px!important;font-size:12px!important}
+  .jobs-topnav-link{font-size:11px!important}
+}
 
 /* ════════════════════════════════════
    FOOTER
@@ -1274,7 +1286,7 @@ footer{
 .onboard-right{padding:2.5rem 3rem;overflow-y:auto;max-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
 .onboard-right-inner{width:100%;max-width:460px}
 .ob-type-switch{display:flex;background:var(--off);border-radius:9px;padding:3px;gap:2px;margin-bottom:1.3rem}
-.ob-type-btn{flex:1;padding:7px;border-radius:7px;border:none;font-family:var(--body);font-size:.77rem;font-weight:600;cursor:pointer;color:var(--ink-45);background:transparent;transition:all .2s}
+.ob-type-btn{flex:1;padding:7px;min-height:44px;border-radius:7px;border:none;font-family:var(--body);font-size:.77rem;font-weight:600;cursor:pointer;color:var(--ink-45);background:transparent;transition:all .2s}
 .ob-type-btn.active{background:var(--white);color:var(--forest);box-shadow:0 1px 4px rgba(14,30,32,.1)}
 .ob-form-title{font-family:var(--head);font-size:1.15rem;font-weight:800;color:var(--ink);letter-spacing:-.03em;margin-bottom:.2rem}
 .ob-form-sub{font-size:.74rem;color:var(--ink-45);margin-bottom:1.2rem}

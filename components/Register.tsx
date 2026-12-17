@@ -221,7 +221,7 @@ export default function Register() {
               </div>
 
               {error && (
-                <p style={{ color: 'var(--coral)', fontSize: '.8rem', marginBottom: '.5rem' }}>{error}</p>
+                <p role="alert" style={{ color: 'var(--coral)', fontSize: '.8rem', marginBottom: '.5rem' }}>{error}</p>
               )}
               <button type="button" className="sub-btn" onClick={doStep1}>
                 <span>{t('Continuar', 'Continue')}</span>
@@ -317,7 +317,7 @@ export default function Register() {
                 type="button"
                 onClick={() => doStep2(true)}
                 disabled={loading}
-                style={{ width: '100%', background: 'transparent', border: 'none', color: 'var(--ink-45)', fontSize: '.8rem', cursor: 'pointer', padding: '.5rem', marginTop: '.25rem', fontFamily: 'var(--body)' }}
+                style={{ width: '100%', background: 'transparent', border: 'none', color: 'var(--ink-45)', fontSize: '.8rem', cursor: 'pointer', padding: '.5rem', marginTop: '.25rem', fontFamily: 'var(--body)', minHeight: 44 }}
               >
                 {t('Omitir por ahora', 'Skip for now')}
               </button>

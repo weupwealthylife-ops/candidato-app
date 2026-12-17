@@ -140,7 +140,7 @@ export default function Pricing() {
           }}>
             <div style={{ flex: 1, minWidth: 280 }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '.55rem', marginBottom: '.55rem' }}>
-                <span style={{ fontSize: '.63rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.12em', color: 'white', background: 'var(--forest)', borderRadius: 20, padding: '3px 10px' }}>
+                <span style={{ fontSize: '.75rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.12em', color: 'white', background: 'var(--forest)', borderRadius: 20, padding: '3px 10px' }}>
                   {t('Gratis', 'Free')}
                 </span>
                 <span style={{ fontFamily: 'var(--head)', fontWeight: 800, fontSize: '1.15rem', color: 'var(--forest)', letterSpacing: '-.02em' }}>
@@ -184,7 +184,7 @@ export default function Pricing() {
           }}>
             <div style={{ flex: 1, minWidth: 280 }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '.55rem', marginBottom: '.55rem' }}>
-                <span style={{ fontSize: '.63rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.12em', color: 'white', background: 'var(--forest)', borderRadius: 20, padding: '3px 10px' }}>
+                <span style={{ fontSize: '.75rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.12em', color: 'white', background: 'var(--forest)', borderRadius: 20, padding: '3px 10px' }}>
                   {t('Servicio premium', 'Premium')}
                 </span>
                 <span style={{ fontFamily: 'var(--head)', fontWeight: 800, fontSize: '1.15rem', color: 'var(--forest)', letterSpacing: '-.02em' }}>

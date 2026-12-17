@@ -136,7 +136,7 @@ export default function SignupPage() {
                       key={t}
                       onClick={() => setUserType(t)}
                       style={{
-                        flex: 1, padding: '.75rem', borderRadius: 7, border: 'none', cursor: 'pointer',
+                        flex: 1, padding: '.75rem', minHeight: 44, borderRadius: 7, border: 'none', cursor: 'pointer',
                         fontFamily: 'var(--body)', fontWeight: 600, fontSize: '.85rem', transition: 'all .15s',
                         background: userType === t ? '#fff' : 'transparent',
                         color: userType === t ? FOREST : '#6a8a8a',
