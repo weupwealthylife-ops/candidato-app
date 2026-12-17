@@ -750,13 +750,13 @@ button:focus-visible,input:focus-visible,select:focus-visible,.btn:focus-visible
 .frow{display:grid;grid-template-columns:1fr 1fr;gap:.65rem}
 .fg{margin-bottom:.65rem}
 .fg label{display:block;font-size:.67rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-45);margin-bottom:.28rem}
-.fg input,.fg select,.fg textarea{
+.fg input,.fg select{
   width:100%;background:var(--white);border:1px solid var(--line);border-radius:7px;
   padding:9px 11px;color:var(--ink);font-family:var(--body);font-size:.83rem;
   outline:none;transition:border-color .2s;-webkit-appearance:none;
 }
-.fg input::placeholder,.fg textarea::placeholder{color:var(--ink-45)}
-.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--forest);box-shadow:0 0 0 3px rgba(27,59,62,.08)}
+.fg input::placeholder{color:var(--ink-45)}
+.fg input:focus,.fg select:focus{border-color:var(--forest);box-shadow:0 0 0 3px rgba(27,59,62,.08)}
 .fg select{cursor:pointer}
 .fg select option{background:var(--white);color:var(--ink)}
 .skrow{display:flex;gap:.4rem}
@@ -1260,9 +1260,9 @@ footer{
       <div class="curator-copy reveal">
         <span class="sec-eye" data-es="Talento curado · Acceso exclusivo" data-en="Curated talent · Exclusive access">Talento curado · Acceso exclusivo</span>
         <h2 class="sec-h2" data-es="El top 1% de esta semana." data-en="This week's top 1%.">El top 1%<br/>de esta semana.</h2>
-        <p class="sec-sub" data-es="Cada semana curámos los perfiles de mayor compatibilidad. Las empresas Pro acceden antes que nadie." data-en="Each week we curate the highest-compatibility profiles. Pro companies access them before anyone else.">Cada semana curámos los perfiles de mayor compatibilidad. Las empresas Pro acceden antes que nadie.</p>
+        <p class="sec-sub" data-es="Cada semana curámos los perfiles de mayor compatibilidad. Las empresas con servicio de Preselección acceden antes que nadie." data-en="Each week we curate the highest-compatibility profiles. Companies on the Pre-selection service access them before anyone else.">Cada semana curámos los perfiles de mayor compatibilidad. Las empresas con servicio de Preselección acceden antes que nadie.</p>
         <div class="curator-gate reveal" style="margin-top:1.5rem">
-          <div class="gate-badge"><span data-es="Solo empresas Pro" data-en="Pro companies only">Solo empresas Pro</span></div>
+          <div class="gate-badge"><span data-es="Solo clientes de Preselección" data-en="Pre-selection clients only">Solo clientes de Preselección</span></div>
           <div class="gate-title" data-es="Accedé al top 1% antes que la competencia." data-en="Access the top 1% before your competition.">Accedé al top 1% antes que la competencia.</div>
           <div class="gate-sub" data-es="Los mejores perfiles se mueven rápido. Acceso prioritario cada lunes." data-en="Top profiles move fast. Priority access every Monday.">Los mejores perfiles se mueven rápido. Acceso prioritario cada lunes.</div>
           <a href="https://wa.me/573205046723" target="_blank" class="btn btn-forest btn-lg" style="margin-top:.8rem" data-es="Hablar con asesor →" data-en="Talk to advisor →">Hablar con asesor →</a>
@@ -1447,119 +1447,75 @@ footer{
   </div>
 </section>
 
-<!-- ── EMPRESAS: precios por vacante y formulario de vacante ── -->
+<!-- ── PRICING — servicios vigentes para empresas ── -->
 <section id="pricing">
   <div class="pricing-head reveal">
     <span class="sec-eye" data-es="Para empresas" data-en="For companies">Para empresas</span>
-    <h2 class="sec-h2" data-es="Tu primera vacante no tiene costo." data-en="Your first vacancy is free.">Tu primera vacante no tiene costo.</h2>
-    <p class="sec-sub" style="margin:.5rem auto 0" data-es="Publicamos tu vacante en nuestra comunidad de más de 10.000 seguidores y te enviamos hojas de vida filtradas en 1 a 2 días hábiles. Pagas por vacante, sin planes mensuales." data-en="We post your vacancy to our community of more than 10,000 followers and send you screened resumes in 1 to 2 business days. You pay per vacancy, no monthly plans.">Publicamos tu vacante en nuestra comunidad de más de 10.000 seguidores y te enviamos hojas de vida filtradas en 1 a 2 días hábiles. Pagas por vacante, sin planes mensuales.</p>
+    <h2 class="sec-h2" data-es="Tu primera vacante, sin costo." data-en="Your first vacancy, at no cost.">Tu primera vacante, sin costo.</h2>
+    <p class="sec-sub" style="margin:.5rem auto 0" data-es="Publicamos tu oferta, filtramos las hojas de vida y en 1 a 2 días hábiles te enviamos los perfiles que mejor encajan, listos para entrevista." data-en="We post your job, screen the resumes and within 1 to 2 business days send you the best-fit profiles, ready to interview.">Publicamos tu oferta, filtramos las hojas de vida y en 1 a 2 días hábiles te enviamos los perfiles que mejor encajan, listos para entrevista.</p>
   </div>
+
+  <div class="reveal" style="max-width:1000px;margin:0 auto 2.2rem;border-radius:18px;padding:1.6rem 2rem;background:linear-gradient(135deg,rgba(27,59,62,.04) 0%,rgba(27,59,62,.09) 100%);border:1.5px solid rgba(27,59,62,.18);display:flex;flex-wrap:wrap;align-items:center;gap:1.5rem;justify-content:space-between">
+    <div style="flex:1;min-width:280px">
+      <div style="display:flex;align-items:center;gap:.55rem;margin-bottom:.55rem;flex-wrap:wrap">
+        <span style="font-size:.63rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--white);background:var(--coral);border-radius:20px;padding:3px 10px" data-es="Prueba sin costo" data-en="Free trial">Prueba sin costo</span>
+        <span style="font-family:var(--head);font-weight:800;font-size:1.15rem;color:var(--forest);letter-spacing:-.02em" data-es="Probá el Servicio 1 con tu primera vacante" data-en="Try Service 1 with your first vacancy">Probá el Servicio 1 con tu primera vacante</span>
+      </div>
+      <p style="font-size:.84rem;color:var(--ink-70);margin:0;line-height:1.6;max-width:560px" data-es="Una vacante por empresa (NIT), con vigencia de 1 mes. Envianos la descripción del cargo y el perfil que buscás a hojasdevida@candidato.com.co y arrancamos." data-en="One vacancy per company (tax ID), valid for 1 month. Send the job description and the profile you need to hojasdevida@candidato.com.co and we get started.">Una vacante por empresa (NIT), con vigencia de 1 mes. Envianos la descripción del cargo y el perfil que buscás a hojasdevida@candidato.com.co y arrancamos.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:.6rem;flex-shrink:0">
+      <a href="mailto:hojasdevida@candidato.com.co?subject=Vacante%20para%20Candidato&amp;body=Empresa%3A%20%0ANIT%3A%20%0ACargo%3A%20%0ACiudad%20y%20modalidad%3A%20%0ASalario%3A%20%0ARequisitos%3A%20%0AContacto%20y%20tel%C3%A9fono%3A%20" class="btn btn-coral" style="justify-content:center;padding:11px 22px" data-es="Enviar mi vacante" data-en="Send my vacancy">Enviar mi vacante</a>
+      <a href="https://wa.me/573205046723?text=Hola%2C%20vengo%20de%20candidato.com.co%20y%20quiero%20enviar%20mi%20primera%20vacante" target="_blank" rel="noopener" class="btn btn-outline" style="justify-content:center;padding:10px 22px" data-es="Escribir por WhatsApp" data-en="Message on WhatsApp">Escribir por WhatsApp</a>
+    </div>
+  </div>
+
   <div class="pgrid">
     <div class="pc reveal" data-d="1">
-      <div class="pce" data-es="Para empezar" data-en="To get started">Para empezar</div>
-      <div class="pcn" data-es="Primera vacante" data-en="First vacancy">Primera vacante</div>
-      <div class="pca" style="font-size:1.6rem" data-es="Sin costo" data-en="Free">Sin costo</div>
+      <div class="pce" data-es="Servicio 1" data-en="Service 1">Servicio 1</div>
+      <div class="pcn" data-es="Publicación y hojas de vida filtradas" data-en="Job posting and screened resumes">Publicación y hojas de vida filtradas</div>
+      <div class="pca"><sup>$</sup>300.000 <span data-es="COP por vacante" data-en="COP per vacancy">COP por vacante</span></div>
       <div class="pcd"></div>
       <ul class="pcf">
-        <li data-es="Publicación de la vacante" data-en="Vacancy posting">Publicación de la vacante</li>
-        <li data-es="Hojas de vida filtradas" data-en="Screened resumes">Hojas de vida filtradas</li>
-        <li data-es="Perfiles en 1 a 2 días hábiles" data-en="Profiles in 1 to 2 business days">Perfiles en 1 a 2 días hábiles</li>
-        <li data-es="Una por empresa (NIT)" data-en="One per company">Una por empresa (NIT)</li>
+        <li data-es="Publicación en nuestros canales y redes (más de 10.000 seguidores)" data-en="Posting on our channels and social media (10,000+ followers)">Publicación en nuestros canales y redes (más de 10.000 seguidores)</li>
+        <li data-es="Filtro inicial de hojas de vida" data-en="Initial resume screening">Filtro inicial de hojas de vida</li>
+        <li data-es="Perfiles prefiltrados en 1 a 2 días hábiles" data-en="Pre-screened profiles in 1 to 2 business days">Perfiles prefiltrados en 1 a 2 días hábiles</li>
+        <li data-es="Vos hacés las entrevistas y la selección" data-en="You run interviews and selection">Vos hacés las entrevistas y la selección</li>
+        <li data-es="Vigencia de 1 mes" data-en="Valid for 1 month">Vigencia de 1 mes</li>
       </ul>
-      <a href="#vacante" class="btn btn-outline" style="width:100%;justify-content:center" data-es="Enviar mi vacante" data-en="Send my vacancy">Enviar mi vacante</a>
+      <a href="mailto:hojasdevida@candidato.com.co?subject=Vacante%20para%20Candidato&amp;body=Empresa%3A%20%0ANIT%3A%20%0ACargo%3A%20%0ACiudad%20y%20modalidad%3A%20%0ASalario%3A%20%0ARequisitos%3A%20%0AContacto%20y%20tel%C3%A9fono%3A%20" class="btn btn-outline" style="width:100%;justify-content:center" data-es="Enviar vacante" data-en="Send vacancy">Enviar vacante</a>
     </div>
     <div class="pc feat reveal" data-d="2">
-      <div class="pce" data-es="Servicio 1" data-en="Service 1">Servicio 1</div>
-      <div class="pcn" data-es="Publicación y hojas de vida filtradas" data-en="Posting and screened resumes">Publicación y hojas de vida filtradas</div>
-      <div class="pca"><sup>$</sup>300.000 <span data-es="/ vacante" data-en="/ vacancy">/ vacante</span></div>
+      <div class="pce" data-es="Servicio 2 · 1 vacante" data-en="Service 2 · 1 vacancy">Servicio 2 · 1 vacante</div>
+      <div class="pcn" data-es="Preselección de candidatos" data-en="Candidate pre-selection">Preselección de candidatos</div>
+      <div class="pca"><sup>$</sup>800.000 <span data-es="COP por vacante" data-en="COP per vacancy">COP por vacante</span></div>
       <div class="pcd"></div>
       <ul class="pcf">
-        <li data-es="Publicación en nuestra comunidad" data-en="Posting to our community">Publicación en nuestra comunidad</li>
-        <li data-es="Envío de hojas de vida filtradas" data-en="Delivery of screened resumes">Envío de hojas de vida filtradas</li>
-        <li data-es="Perfiles en 1 a 2 días hábiles" data-en="Profiles in 1 to 2 business days">Perfiles en 1 a 2 días hábiles</li>
-        <li data-es="Vigencia de un mes" data-en="Valid for one month">Vigencia de un mes</li>
+        <li data-es="Publicación en canales especializados" data-en="Posting on specialized channels">Publicación en canales especializados</li>
+        <li data-es="Contacto directo con los candidatos filtrados" data-en="Direct contact with screened candidates">Contacto directo con los candidatos filtrados</li>
+        <li data-es="Validación personal, laboral y de antecedentes" data-en="Personal, employment and background checks">Validación personal, laboral y de antecedentes</li>
+        <li data-es="Pruebas técnicas o de conocimientos" data-en="Technical or knowledge tests">Pruebas técnicas o de conocimientos</li>
+        <li data-es="Informe con el top 3 a 5 y recomendaciones" data-en="Report with the top 3 to 5 and recommendations">Informe con el top 3 a 5 y recomendaciones</li>
+        <li data-es="Vigencia de 1 mes" data-en="Valid for 1 month">Vigencia de 1 mes</li>
       </ul>
-      <a href="#vacante" class="btn btn-coral" style="width:100%;justify-content:center" data-es="Publicar vacante" data-en="Post a vacancy">Publicar vacante</a>
+      <a href="https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselecci%C3%B3n%20de%20candidatos%20para%201%20vacante" target="_blank" rel="noopener" class="btn btn-coral" style="width:100%;justify-content:center" data-es="Contratar" data-en="Get started">Contratar</a>
     </div>
     <div class="pc reveal" data-d="3">
-      <div class="pce" data-es="Servicio 2" data-en="Service 2">Servicio 2</div>
+      <div class="pce" data-es="Servicio 2 · 2 vacantes" data-en="Service 2 · 2 vacancies">Servicio 2 · 2 vacantes</div>
       <div class="pcn" data-es="Preselección de candidatos" data-en="Candidate pre-selection">Preselección de candidatos</div>
-      <div class="pca"><sup>$</sup>800.000 <span data-es="/ 1 vacante" data-en="/ 1 vacancy">/ 1 vacante</span></div>
-      <div class="pcn" style="margin-top:.2rem" data-es="o $1.200.000 por 2 vacantes" data-en="or $1,200,000 for 2 vacancies">o $1.200.000 por 2 vacantes</div>
+      <div class="pca"><sup>$</sup>1.200.000 <span data-es="COP por 2 vacantes" data-en="COP for 2 vacancies">COP por 2 vacantes</span></div>
       <div class="pcd"></div>
       <ul class="pcf">
-        <li data-es="Contacto directo con los candidatos" data-en="Direct contact with candidates">Contacto directo con los candidatos</li>
-        <li data-es="Verificación de referencias personales y laborales" data-en="Personal and work reference checks">Verificación de referencias personales y laborales</li>
-        <li data-es="Revisión de antecedentes" data-en="Background check">Revisión de antecedentes</li>
-        <li data-es="Pruebas técnicas" data-en="Technical tests">Pruebas técnicas</li>
-        <li data-es="Informe con los 3 a 5 mejores perfiles" data-en="Report with the top 3 to 5 profiles">Informe con los 3 a 5 mejores perfiles</li>
-        <li data-es="Vigencia de un mes" data-en="Valid for one month">Vigencia de un mes</li>
+        <li data-es="Todo lo del Servicio 2 para cada vacante" data-en="Everything in Service 2 for each vacancy">Todo lo del Servicio 2 para cada vacante</li>
+        <li data-es="Ahorrás $400.000 COP" data-en="Save $400,000 COP">Ahorrás $400.000 COP</li>
+        <li data-es="Informe con el top 3 a 5 por vacante" data-en="Top 3 to 5 report per vacancy">Informe con el top 3 a 5 por vacante</li>
+        <li data-es="Vigencia de 1 mes" data-en="Valid for 1 month">Vigencia de 1 mes</li>
       </ul>
-      <a href="#vacante" class="btn btn-outline" style="width:100%;justify-content:center" data-es="Solicitar preselección" data-en="Request pre-selection">Solicitar preselección</a>
+      <a href="https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselecci%C3%B3n%20de%20candidatos%20para%202%20vacantes" target="_blank" rel="noopener" class="btn btn-outline" style="width:100%;justify-content:center" data-es="Contratar" data-en="Get started">Contratar</a>
     </div>
   </div>
-  <p style="text-align:center;margin-top:1.2rem;font-size:.8rem;color:var(--ink-45)" data-es="Valores en pesos colombianos (COP) por vacante. La vacante sin costo aplica una vez por empresa y para el Servicio 1." data-en="Prices in Colombian pesos (COP) per vacancy. The free vacancy applies once per company and to Service 1.">Valores en pesos colombianos (COP) por vacante. La vacante sin costo aplica una vez por empresa y para el Servicio 1.</p>
 
-  <div class="form-box reveal" id="vacante" style="max-width:720px;margin:2.5rem auto 0">
-    <div class="form-hd">
-      <h3 data-es="Envíanos tu vacante" data-en="Send us your vacancy">Envíanos tu vacante</h3>
-      <p data-es="Te respondemos el mismo día hábil desde hojasdevida@candidato.com.co" data-en="We reply the same business day from hojasdevida@candidato.com.co">Te respondemos el mismo día hábil desde hojasdevida@candidato.com.co</p>
-    </div>
-    <div class="frow">
-      <div class="fg"><label data-es="Empresa" data-en="Company">Empresa</label><input type="text" id="vemp" placeholder="Nombre de la empresa"/></div>
-      <div class="fg"><label data-es="Tu nombre" data-en="Your name">Tu nombre</label><input type="text" id="vnom" placeholder="Nombre y cargo"/></div>
-    </div>
-    <div class="frow">
-      <div class="fg"><label>Email</label><input type="email" id="vema" placeholder="tu@empresa.com"/></div>
-      <div class="fg"><label data-es="Teléfono (opcional)" data-en="Phone (optional)">Teléfono (opcional)</label><input type="tel" id="vtel" placeholder="+57 300 000 0000"/></div>
-    </div>
-    <div class="frow">
-      <div class="fg"><label data-es="Cargo a cubrir" data-en="Role to fill">Cargo a cubrir</label><input type="text" id="vcar" placeholder="Ej.: Asesor comercial"/></div>
-      <div class="fg"><label data-es="Ciudad" data-en="City">Ciudad</label><input type="text" id="vciu" placeholder="Cali, Bogotá..."/></div>
-    </div>
-    <div class="frow">
-      <div class="fg"><label data-es="Salario y tipo de contrato" data-en="Salary and contract type">Salario y tipo de contrato</label><input type="text" id="vsal" placeholder="Ej.: $1.800.000, término indefinido"/></div>
-      <div class="fg">
-        <label data-es="Servicio" data-en="Service">Servicio</label>
-        <select id="vser">
-          <option>Primera vacante sin costo</option>
-          <option>Servicio 1 - $300.000 por vacante</option>
-          <option>Servicio 2 - Preselección $800.000 (1 vacante)</option>
-          <option>Servicio 2 - Preselección $1.200.000 (2 vacantes)</option>
-        </select>
-      </div>
-    </div>
-    <div class="fg"><label data-es="Requisitos y funciones" data-en="Requirements and duties">Requisitos y funciones</label><textarea id="vreq" rows="4" style="resize:vertical" placeholder="Experiencia, estudios, horario, funciones principales"></textarea></div>
-    <button class="sub-btn" onclick="enviarVacante()"><span data-es="Enviar vacante" data-en="Send vacancy">Enviar vacante</span></button>
-    <p class="form-note" id="vnote" data-es="Se abre tu correo con la información lista para enviar a hojasdevida@candidato.com.co." data-en="Your email app opens with the information ready to send to hojasdevida@candidato.com.co.">Se abre tu correo con la información lista para enviar a hojasdevida@candidato.com.co.</p>
-  </div>
+  <p class="reveal" style="text-align:center;margin-top:2rem;font-size:.82rem;color:var(--ink-45)" data-es="¿Cómo comenzar? Indicanos qué servicio querés y compartinos el perfil de la vacante a hojasdevida@candidato.com.co" data-en="How to start? Tell us which service you want and share the job profile at hojasdevida@candidato.com.co">¿Cómo comenzar? Indicanos qué servicio querés y compartinos el perfil de la vacante a hojasdevida@candidato.com.co</p>
 </section>
-<script>
-function enviarVacante() {
-  var v = function (id) { return (document.getElementById(id).value || '').trim(); };
-  var empresa = v('vemp'), email = v('vema'), cargo = v('vcar');
-  if (!empresa || !email || !cargo) {
-    alert(lang === 'en' ? 'Please fill in company, email and role.' : 'Completa empresa, email y cargo a cubrir.');
-    return;
-  }
-  var cuerpo = [
-    'Empresa: ' + empresa,
-    'Contacto: ' + v('vnom'),
-    'Email: ' + email,
-    'Teléfono: ' + v('vtel'),
-    'Cargo: ' + cargo,
-    'Ciudad: ' + v('vciu'),
-    'Salario y contrato: ' + v('vsal'),
-    'Servicio: ' + v('vser'),
-    '',
-    'Requisitos y funciones:',
-    v('vreq')
-  ].join('\n');
-  window.location.href = 'mailto:hojasdevida@candidato.com.co'
-    + '?subject=' + encodeURIComponent('Vacante: ' + cargo + ' - ' + empresa)
-    + '&body=' + encodeURIComponent(cuerpo);
-}
-</script>
 
 <!-- ── CONTACT — icon CTAs only ── -->
 <section id="contact">
