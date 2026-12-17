@@ -1286,7 +1286,7 @@ footer{
 .onboard-right{padding:2.5rem 3rem;overflow-y:auto;max-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
 .onboard-right-inner{width:100%;max-width:460px}
 .ob-type-switch{display:flex;background:var(--off);border-radius:9px;padding:3px;gap:2px;margin-bottom:1.3rem}
-.ob-type-btn{flex:1;padding:7px;border-radius:7px;border:none;font-family:var(--body);font-size:.77rem;font-weight:600;cursor:pointer;color:var(--ink-45);background:transparent;transition:all .2s}
+.ob-type-btn{flex:1;padding:7px;min-height:44px;border-radius:7px;border:none;font-family:var(--body);font-size:.77rem;font-weight:600;cursor:pointer;color:var(--ink-45);background:transparent;transition:all .2s}
 .ob-type-btn.active{background:var(--white);color:var(--forest);box-shadow:0 1px 4px rgba(14,30,32,.1)}
 .ob-form-title{font-family:var(--head);font-size:1.15rem;font-weight:800;color:var(--ink);letter-spacing:-.03em;margin-bottom:.2rem}
 .ob-form-sub{font-size:.74rem;color:var(--ink-45);margin-bottom:1.2rem}

@@ -16,7 +16,7 @@ export default function NotFound() {
     }}>
       {/* Minimal nav */}
       <nav style={{ height: 64, display: 'flex', alignItems: 'center', padding: '0 max(5vw,24px)', borderBottom: '1px solid rgba(14,30,32,.07)' }}>
-        <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: 8, textDecoration: 'none' }}>
+        <Link href="/" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, textDecoration: 'none', minHeight: 44 }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/bird-logo.png" alt="Candidato" width={24} height={24} style={{ objectFit: 'contain' }} />
           <span style={{ fontFamily: 'var(--font-sora, system-ui)', fontWeight: 700, fontSize: '.95rem', color: '#1B3B3E' }}>Candidato®</span>

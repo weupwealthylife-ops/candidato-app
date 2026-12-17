@@ -78,7 +78,7 @@ export default async function JobsPage({
     <div style={{ minHeight: '100vh', backgroundColor: offWhite, fontFamily: "var(--body, 'Instrument Sans', system-ui, sans-serif)" }}>
       {/* Nav */}
       <div className="jobs-topnav" style={{ background: forest, padding: '0 24px', height: 60, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        <a href="https://candidato.com.co" style={{ color: 'white', fontWeight: 700, fontSize: '13px', letterSpacing: '0.08em', textTransform: 'uppercase', textDecoration: 'none', flexShrink: 1, minWidth: 0 }}>
+        <a href="https://candidato.com.co" style={{ color: 'white', fontWeight: 700, fontSize: '13px', letterSpacing: '0.08em', textTransform: 'uppercase', textDecoration: 'none', flexShrink: 1, minWidth: 0, display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>
           Candidato® ✦
         </a>
         <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexShrink: 0 }}>
