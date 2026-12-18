@@ -4,7 +4,7 @@ import { createClient as createSupabaseClient } from '@supabase/supabase-js'
 const MP_ACCESS_TOKEN = process.env.MP_ACCESS_TOKEN!
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://candidato.com.co'
 
-const BUNDLE_PRICES: Record<number, number> = { 1: 300000, 2: 500000, 3: 700000 }
+const BUNDLE_PRICES: Record<number, number> = { 1: 300000, 2: 600000, 3: 900000 }
 
 function baseUrl(raw: string): string {
   try { const u = new URL(raw); return `${u.protocol}//${u.host}` } catch { return raw }

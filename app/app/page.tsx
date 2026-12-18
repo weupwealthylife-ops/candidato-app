@@ -1343,8 +1343,8 @@ export default function AppPage() {
                             {jobtitle.trim() && (() => {
                               const OB_PLANS = [
                                 { qty: 1, price: 300000, label: t('1 vacante', '1 listing'), badge: '' },
-                                { qty: 2, price: 500000, label: t('2 vacantes', '2 listings'), badge: t('Ahorrás $100.000', 'Save $100K') },
-                                { qty: 3, price: 700000, label: t('3 vacantes', '3 listings'), badge: t('Ahorrás $200.000', 'Save $200K') },
+                                { qty: 2, price: 600000, label: t('2 vacantes', '2 listings'), badge: '' },
+                                { qty: 3, price: 900000, label: t('3 vacantes', '3 listings'), badge: '' },
                               ]
                               return (
                                 <div style={{ marginBottom: '.9rem' }}>
@@ -1391,7 +1391,7 @@ export default function AppPage() {
                               {submitting
                                 ? t('Redirigiendo…', 'Redirecting…')
                                 : jobtitle.trim()
-                                  ? t(`Continuar al pago · $${({ 1: 300000, 2: 500000, 3: 700000 } as Record<number,number>)[coQty].toLocaleString('es-CO')} COP →`, `Continue to payment · $${({ 1: 300000, 2: 500000, 3: 700000 } as Record<number,number>)[coQty].toLocaleString('es-CO')} COP →`)
+                                  ? t(`Continuar al pago · $${({ 1: 300000, 2: 600000, 3: 900000 } as Record<number,number>)[coQty].toLocaleString('es-CO')} COP →`, `Continue to payment · $${({ 1: 300000, 2: 600000, 3: 900000 } as Record<number,number>)[coQty].toLocaleString('es-CO')} COP →`)
                                   : t('Crear cuenta', 'Create account')}
                             </button>
                           </div>
@@ -4285,8 +4285,8 @@ function PostJobView({ userEmail, onSuccess, t }: {
 
   const PLANS = [
     { qty: 1, price: 300000, label: t('1 vacante', '1 listing'), badge: '' },
-    { qty: 2, price: 500000, label: t('2 vacantes', '2 listings'), badge: t('Ahorrás $100.000', 'Save $100K') },
-    { qty: 3, price: 700000, label: t('3 vacantes', '3 listings'), badge: t('Ahorrás $200.000', 'Save $200K') },
+    { qty: 2, price: 600000, label: t('2 vacantes', '2 listings'), badge: '' },
+    { qty: 3, price: 900000, label: t('3 vacantes', '3 listings'), badge: '' },
   ]
   const activePlan = PLANS.find(p => p.qty === qty)!
 
@@ -4445,7 +4445,7 @@ function PostJobView({ userEmail, onSuccess, t }: {
             {t('Top 5 candidatos validados por nuestro equipo.', 'Top 5 candidates validated by our team.')}
           </div>
           <div style={{ marginTop: '.4rem', fontSize: '.72rem', fontWeight: 700, color: 'var(--forest)' }}>
-            {t('Desde $800.000 COP/mes', 'From $800,000 COP/mo')}
+            {t('Desde $800.000 COP por vacante', 'From $800,000 COP per listing')}
           </div>
         </button>
       </div>

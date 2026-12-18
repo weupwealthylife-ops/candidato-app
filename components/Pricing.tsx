@@ -5,132 +5,73 @@ import { useLang } from '@/lib/LangContext'
 
 type ServiceTab = 'matching' | 'preseleccion'
 
+// Precios de la propuesta de servicio (diciembre 2026). Valores en COP por vacante, vigencia de un mes.
 const MATCHING_PLANS = [
   {
     qty: 1,
     price: '300.000',
-    label: { es: '1 vacante', en: '1 listing' },
-    badge: null,
+    priceSuffix: { es: ' / vacante', en: ' / listing' },
+    label: { es: 'Publicación y hojas de vida filtradas', en: 'Posting and screened resumes' },
+    badge: { es: 'Primera vacante sin costo', en: 'First listing free' },
     features: {
-      es: ['Matching inteligente', 'Candidatos preseleccionados', 'Score de compatibilidad', 'Activa por 1 mes', 'Soporte por WhatsApp'],
-      en: ['Smart matching', 'Pre-screened candidates', 'Compatibility score', 'Active for 1 month', 'WhatsApp support'],
+      es: ['Publicación en nuestra comunidad', 'Envío de hojas de vida filtradas', 'Perfiles en 1 a 2 días hábiles', 'Vigencia de un mes', 'La primera vacante no tiene costo (una por empresa)'],
+      en: ['Posting to our community', 'Delivery of screened resumes', 'Profiles in 1 to 2 business days', 'Valid for one month', 'First listing is free (one per company)'],
     },
-    featured: false,
+    featured: true,
     cta: { es: 'Publicar vacante', en: 'Post a listing' },
     href: '/app',
   },
-  {
-    qty: 2,
-    price: '500.000',
-    label: { es: '2 vacantes', en: '2 listings' },
-    badge: { es: 'Más popular', en: 'Most popular' },
-    features: {
-      es: ['Todo lo de 1 vacante', 'Segunda vacante con descuento', '2 × matching automático', 'Resultados en 24 h', 'Ahorrás $100.000 COP'],
-      en: ['Everything in 1 listing', 'Second listing at a discount', '2× automatic matching', 'Results in 24 h', 'Save $100,000 COP'],
-    },
-    featured: true,
-    cta: { es: 'Publicar 2 vacantes', en: 'Post 2 listings' },
-    href: '/app',
-  },
-  {
-    qty: 3,
-    price: '700.000',
-    label: { es: '3 vacantes', en: '3 listings' },
-    badge: null,
-    features: {
-      es: ['Todo lo de 2 vacantes', 'Tercera vacante incluida', 'Prioridad en soporte', 'Acceso a candidatos Top 1%', 'Ahorrás $200.000 COP'],
-      en: ['Everything in 2 listings', 'Third listing included', 'Priority support', 'Access to Top 1% candidates', 'Save $200,000 COP'],
-    },
-    featured: false,
-    cta: { es: 'Publicar 3 vacantes', en: 'Post 3 listings' },
-    href: '/app',
-  },
 ]
+
+const PRESELECCION_FEATURES = {
+  es: [
+    'Contacto directo con los candidatos',
+    'Verificación de referencias personales y laborales',
+    'Revisión de antecedentes',
+    'Pruebas técnicas',
+    'Informe con los 3 a 5 mejores perfiles',
+    'Vigencia de un mes',
+  ],
+  en: [
+    'Direct contact with candidates',
+    'Personal and work reference checks',
+    'Background check',
+    'Technical tests',
+    'Report with the top 3 to 5 profiles',
+    'Valid for one month',
+  ],
+}
 
 const PRESELECCION_PLANS = [
   {
     qty: 1,
     price: '800.000',
-    priceSuffix: { es: ' · 1 mes', en: ' · 1 month' },
     label: { es: '1 vacante', en: '1 listing' },
     badge: null,
-    features: {
-      es: [
-        'Validación completa de perfil',
-        'Verificación de experiencia laboral',
-        'Evaluación de conocimientos del área',
-        'Verificación de entorno y referencias',
-        'Top 5 candidatos ideales entregados',
-        'Soporte dedicado por WhatsApp',
-      ],
-      en: [
-        'Full profile validation',
-        'Work experience verification',
-        'Area knowledge assessment',
-        'Background & reference check',
-        'Top 5 ideal candidates delivered',
-        'Dedicated WhatsApp support',
-      ],
-    },
+    features: PRESELECCION_FEATURES,
     featured: false,
     cta: { es: 'Contratar servicio', en: 'Get started' },
-    href: 'https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselección%20y%20Validación%20para%201%20vacante%20en%20candidato.com.co',
+    href: 'https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselección%20para%201%20vacante%20en%20candidato.com.co',
   },
   {
     qty: 2,
-    price: '1.400.000',
-    priceSuffix: { es: ' · 1 mes', en: ' · 1 month' },
+    price: '1.200.000',
     label: { es: '2 vacantes', en: '2 listings' },
-    badge: { es: 'Más popular', en: 'Most popular' },
-    features: {
-      es: [
-        'Todo lo de 1 vacante',
-        'Segunda vacante con descuento',
-        'Top 5 candidatos por vacante',
-        'Informe comparativo de perfiles',
-        'Entrega en 48 h hábiles',
-        'Ahorrás $200.000 COP',
-      ],
-      en: [
-        'Everything in 1 listing',
-        'Second listing at a discount',
-        'Top 5 candidates per listing',
-        'Comparative profile report',
-        'Delivery in 48 business hours',
-        'Save $200,000 COP',
-      ],
-    },
+    badge: { es: 'Mejor valor', en: 'Best value' },
+    features: PRESELECCION_FEATURES,
     featured: true,
     cta: { es: 'Contratar 2 vacantes', en: 'Get 2 listings' },
-    href: 'https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselección%20y%20Validación%20para%202%20vacantes%20en%20candidato.com.co',
+    href: 'https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselección%20para%202%20vacantes%20en%20candidato.com.co',
   },
   {
     qty: 3,
     price: '2.000.000',
-    priceSuffix: { es: ' · 1 mes', en: ' · 1 month' },
     label: { es: '3 vacantes', en: '3 listings' },
-    badge: null,
-    features: {
-      es: [
-        'Todo lo de 2 vacantes',
-        'Tercera vacante incluida',
-        'Prioridad en entrega',
-        'Acceso a candidatos Top 1%',
-        'Reemplazo gratuito si no hay match',
-        'Ahorrás $400.000 COP',
-      ],
-      en: [
-        'Everything in 2 listings',
-        'Third listing included',
-        'Priority delivery',
-        'Access to Top 1% candidates',
-        'Free replacement if no match',
-        'Save $400,000 COP',
-      ],
-    },
+    badge: { es: 'Ahorrás $400.000', en: 'Save $400,000' },
+    features: PRESELECCION_FEATURES,
     featured: false,
     cta: { es: 'Contratar 3 vacantes', en: 'Get 3 listings' },
-    href: 'https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselección%20y%20Validación%20para%203%20vacantes%20en%20candidato.com.co',
+    href: 'https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Preselección%20para%203%20vacantes%20en%20candidato.com.co',
   },
 ]
 
@@ -144,11 +85,11 @@ export default function Pricing() {
     <section id="pricing">
       <div className="pricing-head">
         <span className="sec-eye">{t('Para empresas', 'For companies')}</span>
-        <h2 className="sec-h2">{t('Empezá gratis. Escalá cuando estés listo.', 'Start free. Scale when you\'re ready.')}</h2>
+        <h2 className="sec-h2">{t('Tu primera vacante no tiene costo.', 'Your first listing is free.')}</h2>
         <p className="sec-sub" style={{ margin: '.5rem auto 0' }}>
           {t(
-            'Publicá una vacante gratuita, activá el matching o delegá la preselección completa a nuestro equipo.',
-            'Post a free listing, activate matching, or delegate full candidate screening to our team.',
+            'Pagas por vacante, sin planes mensuales: hojas de vida filtradas por $300.000 o preselección completa desde $800.000.',
+            'You pay per listing, no monthly plans: screened resumes for $300,000 or full pre-selection from $800,000.',
           )}
         </p>
       </div>
@@ -168,7 +109,7 @@ export default function Pricing() {
               boxShadow: tab === 'matching' ? '0 2px 8px rgba(27,59,62,.25)' : 'none',
             }}
           >
-            {t('Matching', 'Matching')}
+            {t('Hojas de vida filtradas', 'Screened resumes')}
           </button>
           <button
             onClick={() => setTab('preseleccion')}
@@ -182,7 +123,7 @@ export default function Pricing() {
               boxShadow: tab === 'preseleccion' ? '0 2px 8px rgba(27,59,62,.25)' : 'none',
             }}
           >
-            {t('Preselección & Validación', 'Screening & Validation')}
+            {t('Preselección', 'Pre-selection')}
           </button>
         </div>
       </div>
@@ -252,16 +193,16 @@ export default function Pricing() {
               </div>
               <p style={{ fontSize: '.84rem', color: 'var(--ink-70)', margin: '0 0 .75rem', lineHeight: 1.6, maxWidth: 500 }}>
                 {t(
-                  'Nuestro equipo valida candidatos: perfil, experiencia, conocimientos y entorno. Te entregamos los top 5 listos para entrevistar — con su Match Graph personalizado.',
-                  'Our team validates candidates: profile, experience, knowledge, and background. We deliver the top 5 ready to interview — with their personalized Match Graph.',
+                  'Nuestro equipo contacta a los candidatos, verifica referencias y antecedentes y aplica pruebas técnicas. Te entregamos los 3 a 5 mejores perfiles listos para entrevistar.',
+                  'Our team contacts candidates, checks references and background, and runs technical tests. We deliver the top 3 to 5 profiles ready to interview.',
                 )}
               </p>
               <div style={{ display: 'flex', gap: '1.1rem', flexWrap: 'wrap', marginBottom: '.7rem' }}>
                 {[
                   t('✓ Validación completa', '✓ Full validation'),
-                  t('✓ Top 5 candidatos', '✓ Top 5 candidates'),
-                  t('✓ Entrega en 48h', '✓ 48h delivery'),
-                  t('✓ Reemplazo sin costo', '✓ Free replacement'),
+                  t('✓ Top 3 a 5 candidatos', '✓ Top 3 to 5 candidates'),
+                  t('✓ Pruebas técnicas', '✓ Technical tests'),
+                  t('✓ Vigencia de un mes', '✓ Valid for one month'),
                 ].map(f => (
                   <span key={f} style={{ fontSize: '.77rem', color: 'var(--forest)', fontWeight: 700 }}>{f}</span>
                 ))}
@@ -341,8 +282,8 @@ export default function Pricing() {
         {tab === 'matching' ? (
           <>
             {t(
-              '¿Más de 3 vacantes o necesitás un plan enterprise? ',
-              'More than 3 listings or need an enterprise plan? ',
+              '¿Tenés varias vacantes al mismo tiempo? ',
+              'Several listings at once? ',
             )}
             <a
               href="https://wa.me/573205046723?text=Hola%2C%20vengo%20de%20candidato.com.co%20y%20me%20interesa%20un%20plan%20enterprise"
@@ -356,8 +297,8 @@ export default function Pricing() {
         ) : (
           <>
             {t(
-              '¿Tenés más de 3 vacantes o querés una demo? ',
-              'More than 3 roles or want a demo? ',
+              '¿Más de 2 vacantes para preselección? ',
+              'More than 2 roles for pre-selection? ',
             )}
             <a
               href="https://wa.me/573205046723?text=Hola%2C%20me%20interesa%20una%20demo%20del%20servicio%20de%20Preselección%20de%20candidato.com.co"
